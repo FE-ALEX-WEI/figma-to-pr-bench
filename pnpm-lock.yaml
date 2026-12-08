@@ -11,6 +11,9 @@ importers:
       playwright-core:
         specifier: ^1.52.0
         version: 1.65.2
+      pngjs:
+        specifier: ^7.0.0
+        version: 7.0.0
       tsx:
         specifier: ^4.19.3
         version: 4.23.15
