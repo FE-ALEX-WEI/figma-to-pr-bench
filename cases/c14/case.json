@@ -1,0 +1,20 @@
+{
+  "id": "c14",
+  "slug": "noisy-deep-nesting-panel",
+  "name": "深层嵌套 + 隐藏废弃图层面板",
+  "category": "noisy-figma",
+  "seed3": false,
+  "origin": "noisy",
+  "isOriginal": false,
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "darkMode": true,
+  "allowedAbsoluteCount": 0,
+  "tokenPolicy": "strict-semantic"
+}

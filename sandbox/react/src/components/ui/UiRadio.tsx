@@ -1,0 +1,40 @@
+export interface UiRadioProps {
+  checked?: boolean;
+  disabled?: boolean;
+  label?: string;
+  onChange?: () => void;
+  className?: string;
+}
+
+export function UiRadio({
+  checked = false,
+  disabled = false,
+  label,
+  onChange,
+  className = '',
+}: UiRadioProps) {
+  return (
+    <div
+      data-ui-component="UiRadio"
+      data-checked={String(checked)}
+      className={['inline-flex items-center gap-2', className].filter(Boolean).join(' ')}
+    >
+      <button
+        type="button"
+        role="radio"
+        aria-checked={checked}
+        disabled={disabled}
+        onClick={() => onChange?.()}
+        className={[
+          'inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full border transition-colors',
+          'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-border-focus',
+          'disabled:cursor-not-allowed disabled:opacity-50',
+          checked ? 'border-primary bg-surface' : 'border-border-strong bg-surface',
+        ].join(' ')}
+      >
+        {checked ? <span className="h-2 w-2 rounded-full bg-primary" /> : null}
+      </button>
+      {label ? <span className="text-sm text-fg-primary">{label}</span> : null}
+    </div>
+  );
+}

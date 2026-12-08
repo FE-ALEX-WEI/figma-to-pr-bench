@@ -1,0 +1,20 @@
+{
+  "id": "c02",
+  "slug": "order-summary-card",
+  "name": "订单详情摘要卡",
+  "category": "tokens-components",
+  "seed3": false,
+  "origin": "original",
+  "isOriginal": true,
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "darkMode": true,
+  "allowedAbsoluteCount": 0,
+  "tokenPolicy": "strict-semantic"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "c08",
+  "slug": "ecommerce-sku-panel",
+  "name": "商品 SKU 规格选择信息卡",
+  "category": "cjk-dirty-data",
+  "seed3": false,
+  "origin": "original",
+  "isOriginal": true,
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "darkMode": true,
+  "allowedAbsoluteCount": 0,
+  "tokenPolicy": "strict-semantic"
+}

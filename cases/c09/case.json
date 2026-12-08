@@ -1,0 +1,20 @@
+{
+  "id": "c09",
+  "slug": "notification-drawer-list",
+  "name": "通知中心时间线",
+  "category": "cjk-dirty-data",
+  "seed3": false,
+  "origin": "remix-cc-by",
+  "isOriginal": false,
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "darkMode": true,
+  "allowedAbsoluteCount": 0,
+  "tokenPolicy": "strict-semantic"
+}

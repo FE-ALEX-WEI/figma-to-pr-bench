@@ -1,0 +1,97 @@
+{
+  "default": {
+    "tickets": [
+      {
+        "code": "ORD-2026-CNUS-998172635412",
+        "title": "上海浦东枢纽清关单据英文品名与 HS 编码同步核验",
+        "summary": "Customer reported customs invoice SKU description mismatch between CN manifest and US destination portal.",
+        "assignee": "张若琳",
+        "initials": "张",
+        "tags": [
+          {
+            "label": "优先处理",
+            "variant": "warning"
+          },
+          {
+            "label": "CN → US",
+            "variant": "primary"
+          },
+          {
+            "label": "清关复核",
+            "variant": "neutral"
+          }
+        ]
+      },
+      {
+        "code": "ORD-2026-EUSG-441098223109",
+        "title": "Singapore Hub 温控传感器离线告警排查",
+        "summary": "冷链车厢 03 号网关在 08:40 UTC 出现短暂心跳丢失，需确认固件重连日志。",
+        "assignee": "Liam Wu",
+        "initials": "LW",
+        "tags": [
+          {
+            "label": "冷链监控",
+            "variant": "destructive"
+          },
+          {
+            "label": "SG Hub",
+            "variant": "neutral"
+          }
+        ]
+      }
+    ]
+  },
+  "overflow": {
+    "tickets": [
+      {
+        "code": "ORD-2026-CNUS-998172635412-EXTENDED-MANIFEST-9910",
+        "title": "上海浦东国际货运枢纽跨境清关电子联单英文商品归类与多国税则号同步核验处理超长工单标题 Bilingual Verification",
+        "summary": "Customer reported customs invoice SKU description mismatch across CN-SHA, HKG, LAX and JFK distribution portals requiring immediate reconciliation before carrier cutoff window closes at 23:59 UTC.",
+        "assignee": "张若琳（跨境关务与合规协调组）",
+        "initials": "张",
+        "tags": [
+          {
+            "label": "特急高优SLA",
+            "variant": "warning"
+          },
+          {
+            "label": "CN-PVG → US-LAX",
+            "variant": "primary"
+          },
+          {
+            "label": "电子关务单证",
+            "variant": "neutral"
+          },
+          {
+            "label": "双语自动核验",
+            "variant": "success"
+          }
+        ]
+      },
+      {
+        "code": "ORD-2026-EUSG-441098223109-TELEMETRY-GATEWAY",
+        "title": "Singapore Changi Hub 冷链物联网网关重连异常与多语种告警推送滞后排查",
+        "summary": "冷链车厢 03 号网关在多节点切换期间出现长达 180 秒的心跳超时，需要研发与现场运维联合追踪日志标识符 TRACE-998172635412881。",
+        "assignee": "Liam Alexander Wu",
+        "initials": "LW",
+        "tags": [
+          {
+            "label": "冷链告警",
+            "variant": "destructive"
+          },
+          {
+            "label": "SG-SIN Hub",
+            "variant": "neutral"
+          },
+          {
+            "label": "IoT Telemetry",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "empty": {
+    "tickets": []
+  }
+}

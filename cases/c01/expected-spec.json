@@ -1,0 +1,31 @@
+{
+  "components": [
+    {
+      "canonicalName": "UiCard",
+      "minCount": 3
+    },
+    {
+      "canonicalName": "UiBadge",
+      "minCount": 1,
+      "expectedVariants": {
+        "variant": [
+          "primary"
+        ]
+      }
+    },
+    {
+      "canonicalName": "UiButton",
+      "minCount": 3,
+      "expectedVariants": {
+        "variant": [
+          "primary",
+          "secondary"
+        ]
+      }
+    },
+    {
+      "canonicalName": "UiDivider",
+      "minCount": 3
+    }
+  ]
+}

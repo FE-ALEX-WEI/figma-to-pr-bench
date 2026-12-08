@@ -1,0 +1,21 @@
+{
+  "name": "@bench/runners",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "run:baselines": "tsx src/baselines.ts",
+    "export:site": "tsx src/export-site-data.ts"
+  },
+  "dependencies": {
+    "@bench/grader": "workspace:*",
+    "playwright-core": "^1.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "figma-to-pr-bench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen:tokens": "node sandbox/shared/scripts/generate-tokens.mjs",
+    "check:tokens": "node sandbox/shared/scripts/generate-tokens.mjs --check",
+    "build:cases": "tsx tools/build-case-bundles.mjs",
+    "validate:cases": "node tools/validate-cases.mjs",
+    "build:plugin": "pnpm --filter @bench/figma-exporter build",
+    "build:sandboxes": "pnpm --filter @bench/sandbox-react build && pnpm --filter @bench/sandbox-vue build",
+    "build:site": "pnpm --filter @bench/site build",
+    "typecheck": "pnpm --filter @bench/grader typecheck && pnpm --filter @bench/runners typecheck && pnpm --filter @bench/sandbox-react typecheck && pnpm --filter @bench/sandbox-vue typecheck && pnpm --filter @bench/figma-exporter typecheck && pnpm --filter @bench/site typecheck",
+    "test:grader": "pnpm --filter @bench/grader test",
+    "test:runners": "pnpm --filter @bench/runners test",
+    "bench:baselines": "pnpm --filter @bench/runners run:baselines",
+    "bench:run": "tsx runners/src/run-bench.ts",
+    "bench:export-site": "pnpm --filter @bench/runners export:site",
+    "probe:figma": "node tools/probes/probe1-figma-json.mjs",
+    "probe:color": "tsx tools/probes/probe2-tailwind-v4-color.mjs",
+    "probe:fonts": "node tools/probes/probe3-font-baseline.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.52.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

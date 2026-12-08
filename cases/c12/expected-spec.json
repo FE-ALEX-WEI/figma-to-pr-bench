@@ -1,0 +1,28 @@
+{
+  "components": [
+    {
+      "canonicalName": "UiCard",
+      "minCount": 2
+    },
+    {
+      "canonicalName": "UiBadge",
+      "minCount": 2
+    },
+    {
+      "canonicalName": "UiCheckbox",
+      "minCount": 1
+    },
+    {
+      "canonicalName": "UiRadio",
+      "minCount": 2
+    },
+    {
+      "canonicalName": "UiButton",
+      "minCount": 2
+    },
+    {
+      "canonicalName": "UiDivider",
+      "minCount": 1
+    }
+  ]
+}

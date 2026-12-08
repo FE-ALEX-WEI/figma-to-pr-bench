@@ -1,0 +1,31 @@
+{
+  "components": [
+    {
+      "canonicalName": "UiCard",
+      "minCount": 1
+    },
+    {
+      "canonicalName": "UiAlert",
+      "minCount": 1,
+      "expectedVariants": {
+        "variant": [
+          "warning"
+        ]
+      }
+    },
+    {
+      "canonicalName": "UiBadge",
+      "minCount": 2
+    },
+    {
+      "canonicalName": "UiButton",
+      "minCount": 3,
+      "expectedVariants": {
+        "variant": [
+          "primary",
+          "destructive"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 13px;
+        color: #111827;
+        background: #ffffff;
+      }
+      body {
+        margin: 0;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      h2 {
+        margin: 0;
+        font-size: 15px;
+      }
+      .tabs {
+        display: flex;
+        gap: 6px;
+        border-bottom: 1px solid #e5e7eb;
+        padding-bottom: 8px;
+      }
+      .tab-btn {
+        background: #f3f4f6;
+        color: #374151;
+        border: 0;
+        border-radius: 6px;
+        padding: 6px 10px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .tab-btn.active {
+        background: #111827;
+        color: #ffffff;
+      }
+      .card {
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        padding: 10px 12px;
+        background: #f9fafb;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+      label {
+        font-weight: 600;
+        font-size: 12px;
+        color: #374151;
+      }
+      input[type="text"], select, textarea {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 6px 8px;
+        border: 1px solid #d1d5db;
+        border-radius: 6px;
+        font-size: 12px;
+        background: #ffffff;
+      }
+      textarea {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        min-height: 180px;
+        resize: vertical;
+      }
+      button {
+        border: 0;
+        border-radius: 6px;
+        padding: 8px 12px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .btn-primary {
+        background: #2563eb;
+        color: #ffffff;
+        width: 100%;
+      }
+      .btn-secondary {
+        background: #e5e7eb;
+        color: #111827;
+      }
+      .warn {
+        border-color: #f59e0b;
+        background: #fffbeb;
+        color: #92400e;
+        font-size: 12px;
+        white-space: pre-wrap;
+      }
+      .ok {
+        border-color: #10b981;
+        background: #ecfdf5;
+        color: #065f46;
+        font-size: 12px;
+      }
+      .err {
+        border-color: #ef4444;
+        background: #fef2f2;
+        color: #991b1b;
+        font-size: 12px;
+      }
+      .downloads {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 11px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Figma-to-PR Bench 本地工具（0 配额）</h2>
+
+    <div class="tabs">
+      <button id="tabExportBtn" class="tab-btn active">导出用例包</button>
+      <button id="tabSyncBtn" class="tab-btn">同步 Bench UI Kit 变量</button>
+    </div>
+
+    <div id="exportPanel" style="display: flex; flex-direction: column; gap: 10px;">
+      <div id="selectionBox" class="card">正在读取当前选中节点...</div>
+
+      <div class="card" style="display: flex; flex-direction: column; gap: 8px;">
+        <div class="row">
+          <div style="flex: 1;">
+            <label for="pngName">PNG 文件名（默认 1x 对齐 Playwright）</label>
+            <input id="pngName" type="text" value="desktop-light.png" />
+          </div>
+          <div style="width: 90px;">
+            <label for="scaleSelect">倍率</label>
+            <select id="scaleSelect">
+              <option value="1" selected>1x</option>
+              <option value="2">2x</option>
+            </select>
+          </div>
+        </div>
+        <button id="exportBtn" class="btn-primary">导出 JSON_REST_V1 + PNG + 图片资产</button>
+      </div>
+
+      <div id="statusBox" class="card" style="display: none;"></div>
+      <div id="downloadsBox" class="downloads"></div>
+    </div>
+
+    <div id="syncPanel" style="display: none; flex-direction: column; gap: 10px;">
+      <div class="card" style="display: flex; flex-direction: column; gap: 8px;">
+        <label for="dsJsonInput">粘贴 sandbox/shared/design-system.json 内容：</label>
+        <textarea id="dsJsonInput" placeholder='{ "tokens": { "color": [...], "spacing": [...] } }'></textarea>
+        <button id="syncBtn" class="btn-primary">创建 / 更新 Bench Colors (Light+Dark) & Bench Scale</button>
+      </div>
+      <div id="syncStatusBox" class="card" style="display: none;"></div>
+    </div>
+
+    <script>
+      const tabExportBtn = document.getElementById('tabExportBtn');
+      const tabSyncBtn = document.getElementById('tabSyncBtn');
+      const exportPanel = document.getElementById('exportPanel');
+      const syncPanel = document.getElementById('syncPanel');
+      const selectionBox = document.getElementById('selectionBox');
+      const statusBox = document.getElementById('statusBox');
+      const downloadsBox = document.getElementById('downloadsBox');
+      const pngNameInput = document.getElementById('pngName');
+      const scaleSelect = document.getElementById('scaleSelect');
+      const exportBtn = document.getElementById('exportBtn');
+      const dsJsonInput = document.getElementById('dsJsonInput');
+      const syncBtn = document.getElementById('syncBtn');
+      const syncStatusBox = document.getElementById('syncStatusBox');
+
+      tabExportBtn.onclick = () => {
+        tabExportBtn.classList.add('active');
+        tabSyncBtn.classList.remove('active');
+        exportPanel.style.display = 'flex';
+        syncPanel.style.display = 'none';
+      };
+
+      tabSyncBtn.onclick = () => {
+        tabSyncBtn.classList.add('active');
+        tabExportBtn.classList.remove('active');
+        exportPanel.style.display = 'none';
+        syncPanel.style.display = 'flex';
+      };
+
+      function triggerDownload(filename, blob) {
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }
+
+      function addDownloadRow(label, filename, blob) {
+        const row = document.createElement('div');
+        row.className = 'card row';
+        const info = document.createElement('div');
+        info.innerHTML = `<strong>${label}</strong><br><code>${filename}</code> (${(blob.size / 1024).toFixed(1)} KB)`;
+        const btn = document.createElement('button');
+        btn.className = 'btn-secondary';
+        btn.textContent = '下载';
+        btn.onclick = () => triggerDownload(filename, blob);
+        row.appendChild(info);
+        row.appendChild(btn);
+        downloadsBox.appendChild(row);
+      }
+
+      exportBtn.onclick = () => {
+        statusBox.style.display = 'none';
+        downloadsBox.innerHTML = '';
+        parent.postMessage({ pluginMessage: { type: 'export-selected', scale: Number(scaleSelect.value) } }, '*');
+      };
+
+      syncBtn.onclick = () => {
+        syncStatusBox.style.display = 'none';
+        parent.postMessage({ pluginMessage: { type: 'sync-variables', jsonText: dsJsonInput.value } }, '*');
+      };
+
+      window.onmessage = (event) => {
+        const msg = event.data.pluginMessage;
+        if (!msg) return;
+
+        if (msg.type === 'selection-change') {
+          if (!msg.selection) {
+            selectionBox.textContent = '未选中节点：请在画布中选中 1 个用例根 Frame。';
+          } else {
+            const s = msg.selection;
+            selectionBox.innerHTML = `已选中：<strong>${s.name}</strong> (<code>${s.id}</code>)<br>类型：${s.type} · 尺寸：${s.width} × ${s.height}px`;
+          }
+          return;
+        }
+
+        if (msg.type === 'sync-result') {
+          syncStatusBox.className = 'card ok';
+          syncStatusBox.style.display = 'block';
+          syncStatusBox.textContent = `变量同步完成：${msg.payload.colorCount} 个颜色 Token（Light + Dark Mode）与 ${msg.payload.scaleCount} 个刻度 Token。`;
+          return;
+        }
+
+        if (msg.type === 'sync-error') {
+          syncStatusBox.className = 'card err';
+          syncStatusBox.style.display = 'block';
+          syncStatusBox.textContent = `变量同步失败：${msg.message}`;
+          return;
+        }
+
+        if (msg.type === 'export-error') {
+          statusBox.className = 'card err';
+          statusBox.style.display = 'block';
+          statusBox.textContent = `导出失败：${msg.message}`;
+          return;
+        }
+
+        if (msg.type === 'export-result') {
+          const p = msg.payload;
+          const warnings = [];
+          if (p.audit.nonWhitelistFonts.length > 0) {
+            warnings.push(
+              `[字体违规] 发现 ${p.audit.nonWhitelistFonts.length} 处非白名单字体：\n` +
+                p.audit.nonWhitelistFonts.slice(0, 8).map((f) => `  - ${f.nodeName} (${f.nodeId}): ${f.fontFamily}`).join('\n'),
+            );
+          }
+          if (p.audit.leakNameHits.length > 0) {
+            warnings.push(
+              `[防泄题告警] 发现 ${p.audit.leakNameHits.length} 处疑似前端类名图层名：\n` +
+                p.audit.leakNameHits.slice(0, 8).map((h) => `  - ${h.nodeName} (${h.nodeId})`).join('\n'),
+            );
+          }
+
+          statusBox.style.display = 'block';
+          if (warnings.length > 0) {
+            statusBox.className = 'card warn';
+            statusBox.textContent =
+              `导出成功（${p.audit.nodeCount} 节点 / ${p.audit.textNodesChecked} 文本），但有合规提醒：\n` +
+              warnings.join('\n');
+          } else {
+            statusBox.className = 'card ok';
+            statusBox.textContent =
+              `导出成功并全部通过本地门禁：${p.audit.nodeCount} 节点 · ${p.audit.textNodesChecked} 文本 · ${p.assets.length} 张图片资产。`;
+          }
+
+          const jsonBlob = new Blob([p.restJsonString], { type: 'application/json' });
+          const pngBlob = new Blob([new Uint8Array(p.pngBytes)], { type: 'image/png' });
+          const pngFilename = (pngNameInput.value || 'desktop-light.png').trim();
+
+          addDownloadRow('REST 同构节点快照', 'figma.json', jsonBlob);
+          addDownloadRow(`参考图 (${p.scale}x)`, pngFilename, pngBlob);
+
+          for (const asset of p.assets) {
+            const assetBlob = new Blob([new Uint8Array(asset.bytes)], { type: 'application/octet-stream' });
+            addDownloadRow('图片资产', `assets-${asset.hash.slice(0, 12)}.bin`, assetBlob);
+          }
+        }
+      };
+    </script>
+  </body>
+</html>

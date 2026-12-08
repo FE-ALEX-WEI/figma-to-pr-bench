@@ -1,0 +1,30 @@
+{
+  "id": "c06",
+  "slug": "analytics-kpi-shell",
+  "name": "指标概览顶栏 + 侧边导航壳",
+  "category": "dense-admin",
+  "seed3": false,
+  "origin": "remix-cc-by",
+  "isOriginal": false,
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "darkMode": true,
+  "allowedAbsoluteCount": 0,
+  "tokenPolicy": "strict-semantic"
+}

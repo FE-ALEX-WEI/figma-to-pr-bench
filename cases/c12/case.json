@@ -1,0 +1,25 @@
+{
+  "id": "c12",
+  "slug": "approval-detail-split",
+  "name": "分步向导头 + 审批详情双栏",
+  "category": "responsive-dark",
+  "seed3": false,
+  "origin": "original",
+  "isOriginal": true,
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "darkMode": true,
+  "allowedAbsoluteCount": 0,
+  "tokenPolicy": "strict-semantic"
+}

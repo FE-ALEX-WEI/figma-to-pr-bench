@@ -1,0 +1,37 @@
+{
+  "default": {
+    "steps": [
+      "提交申请",
+      "法务合规",
+      "财务终审"
+    ],
+    "activeStep": 1,
+    "requestTitle": "采购云渲染计算集群年度配额",
+    "applicant": "赵子墨 · 基础架构组",
+    "amount": "¥48,000.00",
+    "confirmed": true,
+    "decision": "approve"
+  },
+  "overflow": {
+    "steps": [
+      "业务需求立项与预算初审",
+      "法务合规与信息安全交叉评估",
+      "集团财务共享中心终审放行"
+    ],
+    "activeStep": 1,
+    "requestTitle": "采购亚太区多节点隔离 Chromium 自动化视觉回归渲染集群年度专有云配额 REQ-2026-998172635412",
+    "applicant": "赵子墨 · 跨端基础架构与质量工程治理中心",
+    "amount": "¥1,248,000.00",
+    "confirmed": true,
+    "decision": "approve"
+  },
+  "empty": {
+    "steps": [],
+    "activeStep": 0,
+    "requestTitle": "暂无待审批单据",
+    "applicant": "—",
+    "amount": "¥0.00",
+    "confirmed": false,
+    "decision": "hold"
+  }
+}

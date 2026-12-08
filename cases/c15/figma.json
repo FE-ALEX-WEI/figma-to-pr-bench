@@ -1,0 +1,272 @@
+{
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewport": "desktop",
+  "document": {
+    "id": "24:1",
+    "name": "noisy-offscale-tokens",
+    "type": "FRAME",
+    "visible": true,
+    "clipsContent": true,
+    "absoluteBoundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 278
+    },
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "color": {
+          "r": 0.9765,
+          "g": 0.9804,
+          "b": 0.9843,
+          "a": 1
+        }
+      }
+    ],
+    "children": [
+      {
+        "id": "24:2",
+        "name": "SurfaceContainer",
+        "type": "FRAME",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 432,
+          "y": 24,
+          "width": 576,
+          "height": 230
+        },
+        "fills": [],
+        "cornerRadius": 7,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.8314,
+              "g": 0.8471,
+              "b": 0.8667,
+              "a": 1
+            }
+          }
+        ],
+        "strokeWeight": 1
+      },
+      {
+        "id": "24:3",
+        "name": "SurfaceContainer",
+        "type": "FRAME",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 457,
+          "y": 53,
+          "width": 106.8,
+          "height": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0784,
+              "g": 0.3333,
+              "b": 0.8471,
+              "a": 1
+            }
+          }
+        ],
+        "cornerRadius": 9999
+      },
+      {
+        "id": "24:4",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "Token 吸附测试",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 12,
+          "fontWeight": 500,
+          "lineHeightPx": 16
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.9882,
+              "g": 0.9882,
+              "b": 0.9882,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 467,
+          "y": 54,
+          "width": 86.8,
+          "height": 17
+        }
+      },
+      {
+        "id": "24:5",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "把近似脏数值收敛回项目规范",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 20,
+          "fontWeight": 700,
+          "lineHeightPx": 28
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 457,
+          "y": 89,
+          "width": 260,
+          "height": 28
+        }
+      },
+      {
+        "id": "24:6",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "即使设计稿里混入了 15px 边距或 ΔE < 1.5 的近似色值，工程实现也必须自动对齐到 p-4 与 bg-primary。",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 14,
+          "fontWeight": 400,
+          "lineHeightPx": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.2235,
+              "g": 0.2392,
+              "b": 0.2706,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 457,
+          "y": 133,
+          "width": 521.77,
+          "height": 40
+        }
+      },
+      {
+        "id": "24:7",
+        "name": "SurfaceContainer",
+        "type": "FRAME",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 457,
+          "y": 193,
+          "width": 133.27,
+          "height": 36
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0784,
+              "g": 0.3333,
+              "b": 0.8471,
+              "a": 1
+            }
+          }
+        ],
+        "cornerRadius": 6
+      },
+      {
+        "id": "24:8",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "采用规范 Token",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 14,
+          "fontWeight": 500,
+          "lineHeightPx": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.9882,
+              "g": 0.9882,
+              "b": 0.9882,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 473,
+          "y": 201,
+          "width": 101.27,
+          "height": 20
+        }
+      },
+      {
+        "id": "24:9",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "查看规则",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 14,
+          "fontWeight": 500,
+          "lineHeightPx": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 618.27,
+          "y": 201,
+          "width": 56,
+          "height": 20
+        }
+      }
+    ]
+  }
+}

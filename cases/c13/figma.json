@@ -1,0 +1,326 @@
+{
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewport": "desktop",
+  "document": {
+    "id": "22:1",
+    "name": "noisy-unstructured-card",
+    "type": "FRAME",
+    "visible": true,
+    "clipsContent": true,
+    "absoluteBoundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 222
+    },
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "color": {
+          "r": 0.9765,
+          "g": 0.9804,
+          "b": 0.9843,
+          "a": 1
+        }
+      }
+    ],
+    "children": [
+      {
+        "id": "22:11",
+        "name": "Group 18",
+        "type": "GROUP",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 222
+        },
+        "children": [
+          {
+            "id": "22:2",
+            "name": "SurfaceContainer",
+            "type": "RECTANGLE",
+            "visible": true,
+            "absoluteBoundingBox": {
+              "x": 464,
+              "y": 24,
+              "width": 512,
+              "height": 174
+            },
+            "fills": [],
+            "cornerRadius": 8,
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.8314,
+                  "g": 0.8471,
+                  "b": 0.8667,
+                  "a": 1
+                }
+              }
+            ],
+            "strokeWeight": 1
+          },
+          {
+            "id": "22:3",
+            "name": "CopyText",
+            "type": "TEXT",
+            "visible": true,
+            "characters": "权限变更审批 #APR-209",
+            "style": {
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 18,
+              "fontWeight": 600,
+              "lineHeightPx": 28
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.0706,
+                  "g": 0.0863,
+                  "b": 0.1137,
+                  "a": 1
+                }
+              }
+            ],
+            "absoluteBoundingBox": {
+              "x": 489,
+              "y": 50,
+              "width": 204.66,
+              "height": 25
+            }
+          },
+          {
+            "id": "22:4",
+            "name": "SurfaceContainer",
+            "type": "RECTANGLE",
+            "visible": true,
+            "absoluteBoundingBox": {
+              "x": 895,
+              "y": 49,
+              "width": 56,
+              "height": 20
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.5412,
+                  "g": 0.298,
+                  "b": 0,
+                  "a": 1
+                }
+              }
+            ],
+            "cornerRadius": 9999
+          },
+          {
+            "id": "22:5",
+            "name": "CopyText",
+            "type": "TEXT",
+            "visible": true,
+            "characters": "待复核",
+            "style": {
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 12,
+              "fontWeight": 500,
+              "lineHeightPx": 16
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.9882,
+                  "g": 0.9882,
+                  "b": 0.9882,
+                  "a": 1
+                }
+              }
+            ],
+            "absoluteBoundingBox": {
+              "x": 905,
+              "y": 50,
+              "width": 36,
+              "height": 17
+            }
+          },
+          {
+            "id": "22:6",
+            "name": "CopyText",
+            "type": "TEXT",
+            "visible": true,
+            "characters": "申请人请求开通测试环境发布流水线只读日志访问权限，有效期 30 天。",
+            "style": {
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": 400,
+              "lineHeightPx": 20
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.2235,
+                  "g": 0.2392,
+                  "b": 0.2706,
+                  "a": 1
+                }
+              }
+            ],
+            "absoluteBoundingBox": {
+              "x": 489,
+              "y": 93,
+              "width": 446.13,
+              "height": 20
+            }
+          },
+          {
+            "id": "22:7",
+            "name": "SurfaceContainer",
+            "type": "RECTANGLE",
+            "visible": true,
+            "absoluteBoundingBox": {
+              "x": 761,
+              "y": 137,
+              "width": 90,
+              "height": 36
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.9098,
+                  "g": 0.9216,
+                  "b": 0.9451,
+                  "a": 1
+                }
+              }
+            ],
+            "cornerRadius": 6,
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.8314,
+                  "g": 0.8471,
+                  "b": 0.8667,
+                  "a": 1
+                }
+              }
+            ],
+            "strokeWeight": 1
+          },
+          {
+            "id": "22:8",
+            "name": "CopyText",
+            "type": "TEXT",
+            "visible": true,
+            "characters": "退回修改",
+            "style": {
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": 500,
+              "lineHeightPx": 20
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.0706,
+                  "g": 0.0863,
+                  "b": 0.1137,
+                  "a": 1
+                }
+              }
+            ],
+            "absoluteBoundingBox": {
+              "x": 778,
+              "y": 145,
+              "width": 56,
+              "height": 20
+            }
+          },
+          {
+            "id": "22:9",
+            "name": "SurfaceContainer",
+            "type": "RECTANGLE",
+            "visible": true,
+            "absoluteBoundingBox": {
+              "x": 863,
+              "y": 137,
+              "width": 88,
+              "height": 36
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.0588,
+                  "g": 0.3216,
+                  "b": 0.8314,
+                  "a": 1
+                }
+              }
+            ],
+            "cornerRadius": 6
+          },
+          {
+            "id": "22:10",
+            "name": "CopyText",
+            "type": "TEXT",
+            "visible": true,
+            "characters": "同意放行",
+            "style": {
+              "fontFamily": "Noto Sans SC",
+              "fontSize": 14,
+              "fontWeight": 500,
+              "lineHeightPx": 20
+            },
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.9882,
+                  "g": 0.9882,
+                  "b": 0.9882,
+                  "a": 1
+                }
+              }
+            ],
+            "absoluteBoundingBox": {
+              "x": 879,
+              "y": 145,
+              "width": 56,
+              "height": 20
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

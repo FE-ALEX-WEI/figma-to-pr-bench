@@ -1,0 +1,16 @@
+{
+  "components": [
+    {
+      "canonicalName": "UiCard",
+      "minCount": 1
+    },
+    {
+      "canonicalName": "UiTooltip",
+      "minCount": 1
+    },
+    {
+      "canonicalName": "UiButton",
+      "minCount": 1
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "default": {
+    "heading": "CloudPulse 企业方案定价",
+    "subheading": "按团队规模与自动化配额弹性计费，支持月付或年付。",
+    "tiers": [
+      {
+        "name": "Starter",
+        "price": "¥0",
+        "period": "/ 月",
+        "desc": "个人开发者与开源验证",
+        "cta": "免费开始",
+        "featured": false,
+        "features": [
+          "3 个活跃项目",
+          "基础 Token 扫描",
+          "社区支持"
+        ]
+      },
+      {
+        "name": "Pro",
+        "price": "¥299",
+        "period": "/ 月",
+        "desc": "成长型前端与设计工程团队",
+        "cta": "升级至 Pro",
+        "featured": true,
+        "badge": "最受欢迎",
+        "features": [
+          "无限项目与分支",
+          "CI/CD 自动门禁",
+          "Dark Mode 对比度审计"
+        ]
+      },
+      {
+        "name": "Enterprise",
+        "price": "¥1,299",
+        "period": "/ 月",
+        "desc": "多业务线私有化部署",
+        "cta": "联系顾问",
+        "featured": false,
+        "features": [
+          "私有化 Docker 集群",
+          "SAML SSO 与审计日志",
+          "专属 SLA 响应"
+        ]
+      }
+    ]
+  },
+  "overflow": {
+    "heading": "CloudPulse 跨国多区域全栈设计工程合规平台超长标题测试 Enterprise Governance Suite 2026",
+    "subheading": "支持多语言混排、超高并发 CI 流水线以及超长不可断行凭证标识符 BILL-2026-CNUS-998172635412-ENTERPRISE 的弹性自动扩展方案。",
+    "tiers": [
+      {
+        "name": "Starter Developer Edition Long Name",
+        "price": "¥0.00",
+        "period": "/ 月按需扩展",
+        "desc": "适合开源团队进行自动化视觉回归与设计系统规范校验的超长说明文案测试",
+        "cta": "立即免费开启验证流程",
+        "featured": false,
+        "features": [
+          "最多支持 30 个并行测试工作流流水线",
+          "Token 合规与硬编码色值扫描",
+          "工单编号 REF-2026-998172635412"
+        ]
+      },
+      {
+        "name": "Pro Engineering Governance Plan",
+        "price": "¥2,999",
+        "period": "/ 月含税",
+        "desc": "面向高并发前端工程团队提供全链路双栈 React 与 Vue 3 自动验收能力",
+        "cta": "立即升级 Pro 团队版",
+        "featured": true,
+        "badge": "推荐团队主力方案",
+        "features": [
+          "无限项目与 PR 自动门禁阻断",
+          "跨视口 1440/768/390 布局压测",
+          "全量 WCAG 2.1 AA 暗黑模式校验"
+        ]
+      },
+      {
+        "name": "Enterprise Dedicated Cluster",
+        "price": "¥12,999",
+        "period": "/ 月年度合约",
+        "desc": "支持多云部署、自定义设计系统映射规则及超长组织编号 ORG-CNUS-884129384712",
+        "cta": "预约架构师一对一方案",
+        "featured": false,
+        "features": [
+          "独立隔离容器与字体基线锁定",
+          "全量历史版本对比与基线快照",
+          "7x24 企业级专属技术支持通道"
+        ]
+      }
+    ]
+  },
+  "empty": {
+    "heading": "CloudPulse 方案定价",
+    "subheading": "",
+    "tiers": []
+  }
+}

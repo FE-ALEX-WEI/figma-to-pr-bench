@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Install Chromium for grader tests
+        run: pnpm exec playwright-core install chromium --with-deps
+
+      - name: Verify Design Tokens SSOT
+        run: pnpm check:tokens
+
+      - name: Typecheck all workspace packages
+        run: pnpm typecheck
+
+      - name: Run grader tests (12 suites/cases incl. M1-M6)
+        run: pnpm test:grader
+
+      - name: Run runners tests
+        run: pnpm test:runners
+
+      - name: Validate frozen 15 CaseBundles
+        run: pnpm validate:cases
+
+      - name: Build sandboxes, Figma plugin, and static Leaderboard site
+        run: pnpm build:sandboxes && pnpm build:plugin && pnpm build:site
+
+      - name: Run Tailwind v4 + culori color fidelity probe
+        run: pnpm probe:color

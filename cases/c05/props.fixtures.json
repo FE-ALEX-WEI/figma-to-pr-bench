@@ -1,0 +1,26 @@
+{
+  "default": {
+    "orgName": "云澜控制台团队",
+    "orgId": "ORG-88412",
+    "billingEmail": "invalid-email-format",
+    "emailError": "请输入有效的企业结算邮箱地址（例如 finance@company.com）",
+    "invoiceNote": "需要开具增值税专用发票，抬头与税号已核验。",
+    "autoRenew": true
+  },
+  "overflow": {
+    "orgName": "云澜控制台亚太区多租户企业基础设施治理委员会及前端平台中心",
+    "orgId": "ORG-2026-CNUS-998172635412-LOCKED",
+    "billingEmail": "very.long.enterprise.billing.contact.department@cloudpulse-global-example.com",
+    "emailError": "邮箱校验失败：企业结算邮箱域名尚未加入白名单列表，请联系管理员在财务合规后台完成域名实名核验后再提交保存。",
+    "invoiceNote": "请按季度合并开具电子专用发票并抄送至华东区财务共享中心，备注订单串号 ORD-2026-CNUS-998172635412 以及项目预算代码 PRJ-FE-2026。",
+    "autoRenew": true
+  },
+  "empty": {
+    "orgName": "",
+    "orgId": "ORG-00000",
+    "billingEmail": "",
+    "emailError": "",
+    "invoiceNote": "",
+    "autoRenew": false
+  }
+}

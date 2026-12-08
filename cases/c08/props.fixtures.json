@@ -1,0 +1,58 @@
+{
+  "default": {
+    "productName": "星图 Pro 机械校准键盘套件",
+    "price": "¥1,299.00",
+    "unit": "/ 套",
+    "stockLabel": "现货直发",
+    "selectedSpec": "87 键 · 哑光深空灰",
+    "specs": [
+      {
+        "label": "87 键 · 哑光深空灰",
+        "disabled": false,
+        "selected": true
+      },
+      {
+        "label": "87 键 · 阳极银",
+        "disabled": false,
+        "selected": false
+      },
+      {
+        "label": "104 键 · 限量联名款",
+        "disabled": true,
+        "selected": false
+      }
+    ]
+  },
+  "overflow": {
+    "productName": "星图 Pro 旗舰双模热插拔机械校准键盘套件（含 PBT 双色注塑中英文双刻键帽与航空插头线材）",
+    "price": "¥12,999.00",
+    "unit": "/ 企业批量定制套装（含三年质保）",
+    "stockLabel": "华东保税仓现货直发 · 48小时内发出",
+    "selectedSpec": "87 键 · 哑光深空灰（静音红轴 Pro 定制版）",
+    "specs": [
+      {
+        "label": "87 键 · 哑光深空灰（静音红轴 Pro 定制版）",
+        "disabled": false,
+        "selected": true
+      },
+      {
+        "label": "87 键 · 阳极氧化铝银色（线性快银轴）",
+        "disabled": false,
+        "selected": false
+      },
+      {
+        "label": "104 键 · 开发者大会限量编号版（暂缺货）",
+        "disabled": true,
+        "selected": false
+      }
+    ]
+  },
+  "empty": {
+    "productName": "商品信息已下架",
+    "price": "¥0.00",
+    "unit": "",
+    "stockLabel": "暂无库存",
+    "selectedSpec": "",
+    "specs": []
+  }
+}

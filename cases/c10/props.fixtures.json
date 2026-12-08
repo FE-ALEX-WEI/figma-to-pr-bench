@@ -1,0 +1,43 @@
+{
+  "default": {
+    "alertTitle": "请妥善保管生产密钥",
+    "alertBody": "密钥仅在创建时完整展示一次，请勿硬编码进前端源码或公开仓库。",
+    "keys": [
+      {
+        "name": "Production Runner Key",
+        "masked": "cp_live_9f2a••••••8c41",
+        "scope": "只读评测",
+        "lastUsed": "今天 19:20"
+      },
+      {
+        "name": "Staging CI Token",
+        "masked": "cp_test_3b10••••••19e7",
+        "scope": "仅限沙盒",
+        "lastUsed": "3 天前"
+      }
+    ]
+  },
+  "overflow": {
+    "alertTitle": "安全合规提醒：检测到多区域高频调用生产环境密钥权限范围较宽",
+    "alertBody": "建议按最小权限原则为不同 CI/CD Runner 分别签发独立密钥，并启用 90 天自动轮换策略。如怀疑泄露请立即吊销标识符 KEY-2026-CNUS-998172635412。",
+    "keys": [
+      {
+        "name": "Global Production Automated Benchmark Runner Primary Access Key",
+        "masked": "cp_live_9f2a77810044312298aabbccddeeff8c41",
+        "scope": "全量只读 + 快照拉取",
+        "lastUsed": "2026-12-07 19:20:44 UTC"
+      },
+      {
+        "name": "Staging Continuous Integration Preview Verification Service Token",
+        "masked": "cp_test_3b1011223344556677889900aabbcc19e7",
+        "scope": "沙盒构建触发",
+        "lastUsed": "2026-12-04 08:11:09 UTC"
+      }
+    ]
+  },
+  "empty": {
+    "alertTitle": "尚未创建 API 密钥",
+    "alertBody": "点击右上角创建新密钥即可接入本地评测脚本。",
+    "keys": []
+  }
+}

@@ -1,0 +1,778 @@
+{
+  "cases": [
+    {
+      "id": "c01",
+      "slug": "pricing-tiers-card",
+      "name": "SaaS 三栏定价卡片",
+      "category": "tokens-components",
+      "seed3": true,
+      "origin": "original",
+      "isOriginal": true,
+      "viewports": [
+        { "name": "desktop", "width": 1440, "height": 900 },
+        { "name": "mobile", "width": 390, "height": 844 }
+      ],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 3 },
+          { "canonicalName": "UiBadge", "minCount": 1, "expectedVariants": { "variant": ["primary"] } },
+          { "canonicalName": "UiButton", "minCount": 3, "expectedVariants": { "variant": ["primary", "secondary"] } },
+          { "canonicalName": "UiDivider", "minCount": 3 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "heading": "CloudPulse 企业方案定价",
+          "subheading": "按团队规模与自动化配额弹性计费，支持月付或年付。",
+          "tiers": [
+            { "name": "Starter", "price": "¥0", "period": "/ 月", "desc": "个人开发者与开源验证", "cta": "免费开始", "featured": false, "features": ["3 个活跃项目", "基础 Token 扫描", "社区支持"] },
+            { "name": "Pro", "price": "¥299", "period": "/ 月", "desc": "成长型前端与设计工程团队", "cta": "升级至 Pro", "featured": true, "badge": "最受欢迎", "features": ["无限项目与分支", "CI/CD 自动门禁", "Dark Mode 对比度审计"] },
+            { "name": "Enterprise", "price": "¥1,299", "period": "/ 月", "desc": "多业务线私有化部署", "cta": "联系顾问", "featured": false, "features": ["私有化 Docker 集群", "SAML SSO 与审计日志", "专属 SLA 响应"] }
+          ]
+        },
+        "overflow": {
+          "heading": "CloudPulse 跨国多区域全栈设计工程合规平台超长标题测试 Enterprise Governance Suite 2026",
+          "subheading": "支持多语言混排、超高并发 CI 流水线以及超长不可断行凭证标识符 BILL-2026-CNUS-998172635412-ENTERPRISE 的弹性自动扩展方案。",
+          "tiers": [
+            { "name": "Starter Developer Edition Long Name", "price": "¥0.00", "period": "/ 月按需扩展", "desc": "适合开源团队进行自动化视觉回归与设计系统规范校验的超长说明文案测试", "cta": "立即免费开启验证流程", "featured": false, "features": ["最多支持 30 个并行测试工作流流水线", "Token 合规与硬编码色值扫描", "工单编号 REF-2026-998172635412"] },
+            { "name": "Pro Engineering Governance Plan", "price": "¥2,999", "period": "/ 月含税", "desc": "面向高并发前端工程团队提供全链路双栈 React 与 Vue 3 自动验收能力", "cta": "立即升级 Pro 团队版", "featured": true, "badge": "推荐团队主力方案", "features": ["无限项目与 PR 自动门禁阻断", "跨视口 1440/768/390 布局压测", "全量 WCAG 2.1 AA 暗黑模式校验"] },
+            { "name": "Enterprise Dedicated Cluster", "price": "¥12,999", "period": "/ 月年度合约", "desc": "支持多云部署、自定义设计系统映射规则及超长组织编号 ORG-CNUS-884129384712", "cta": "预约架构师一对一方案", "featured": false, "features": ["独立隔离容器与字体基线锁定", "全量历史版本对比与基线快照", "7x24 企业级专属技术支持通道"] }
+          ]
+        },
+        "empty": {
+          "heading": "CloudPulse 方案定价",
+          "subheading": "",
+          "tiers": []
+        }
+      }
+    },
+    {
+      "id": "c02",
+      "slug": "order-summary-card",
+      "name": "订单详情摘要卡",
+      "category": "tokens-components",
+      "seed3": false,
+      "origin": "original",
+      "isOriginal": true,
+      "viewports": [{ "name": "desktop", "width": 1440, "height": 900 }],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 1 },
+          { "canonicalName": "UiBadge", "minCount": 2, "expectedVariants": { "variant": ["success", "neutral"] } },
+          { "canonicalName": "UiButton", "minCount": 2, "expectedVariants": { "variant": ["primary", "secondary"] } },
+          { "canonicalName": "UiDivider", "minCount": 2 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "orderNo": "KP-20261207-0482",
+          "status": "已付款待发货",
+          "channel": "KitePay 企业结算",
+          "items": [
+            { "name": "星图工坊设计系统授权（年度席位）", "qty": 3, "amount": "¥2,400.00" },
+            { "name": "CI 视觉并发节点包（10 节点）", "qty": 1, "amount": "¥899.00" }
+          ],
+          "subtotal": "¥3,299.00",
+          "discount": "-¥300.00",
+          "total": "¥2,999.00"
+        },
+        "overflow": {
+          "orderNo": "ORD-2026-CNUS-998172635412-SETTLEMENT",
+          "status": "跨境清关与合规复核已完成",
+          "channel": "KitePay Global Enterprise Multi-Currency Treasury Account",
+          "items": [
+            { "name": "星图工坊全球企业级多端设计系统授权及自动化视觉门禁年度订阅包（含中英双语基线）", "qty": 120, "amount": "¥128,400.00" },
+            { "name": "高并发离线 Chromium 渲染节点扩展包与暗黑模式对比度实时巡检服务", "qty": 24, "amount": "¥19,899.00" }
+          ],
+          "subtotal": "¥148,299.00",
+          "discount": "-¥12,300.00",
+          "total": "¥135,999.00"
+        },
+        "empty": {
+          "orderNo": "",
+          "status": "暂无订单",
+          "channel": "",
+          "items": [],
+          "subtotal": "¥0.00",
+          "discount": "¥0.00",
+          "total": "¥0.00"
+        }
+      }
+    },
+    {
+      "id": "c03",
+      "slug": "team-members-list",
+      "name": "团队成员权限行列表",
+      "category": "tokens-components",
+      "seed3": false,
+      "origin": "original",
+      "isOriginal": true,
+      "viewports": [{ "name": "desktop", "width": 1440, "height": 900 }],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 1 },
+          { "canonicalName": "UiAvatar", "minCount": 3 },
+          { "canonicalName": "UiSelect", "minCount": 3 },
+          { "canonicalName": "UiButton", "minCount": 4 },
+          { "canonicalName": "UiBadge", "minCount": 1 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "workspaceName": "NovaGrid 研发工作区",
+          "members": [
+            { "initials": "林", "name": "林知夏", "email": "zhixia.lin@novagrid.example", "role": "admin", "status": "已激活", "owner": true },
+            { "initials": "EC", "name": "Ethan Chen", "email": "ethan.chen@novagrid.example", "role": "editor", "status": "已激活", "owner": false },
+            { "initials": "周", "name": "周明远", "email": "mingyuan.zhou@novagrid.example", "role": "viewer", "status": "待接收", "owner": false }
+          ]
+        },
+        "overflow": {
+          "workspaceName": "NovaGrid 全球多区域设计系统与前端工程架构委员会工作区 Extended Governance Workspace",
+          "members": [
+            { "initials": "林", "name": "林知夏（首席前端架构与设计系统负责人）", "email": "zhixia.lin.architecture.governance@novagrid-enterprise.example", "role": "admin", "status": "超级管理员", "owner": true },
+            { "initials": "EC", "name": "Ethan Alexander Chen-Williams", "email": "ethan.alexander.chen.williams@novagrid-enterprise.example", "role": "editor", "status": "正常使用中", "owner": false },
+            { "initials": "周", "name": "周明远（跨端视觉回归质量保证专家）", "email": "mingyuan.zhou.qa.automation@novagrid-enterprise.example", "role": "viewer", "status": "等待邮件确认", "owner": false }
+          ]
+        },
+        "empty": {
+          "workspaceName": "NovaGrid 研发工作区",
+          "members": []
+        }
+      }
+    },
+    {
+      "id": "c04",
+      "slug": "filterable-orders-table",
+      "name": "带筛选栏的数据表格",
+      "category": "dense-admin",
+      "seed3": true,
+      "origin": "remix-cc-by",
+      "isOriginal": false,
+      "viewports": [
+        { "name": "desktop", "width": 1440, "height": 900 },
+        { "name": "mobile", "width": 390, "height": 844 }
+      ],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 1 },
+          { "canonicalName": "UiInput", "minCount": 1 },
+          { "canonicalName": "UiSelect", "minCount": 1 },
+          { "canonicalName": "UiTable", "minCount": 1 },
+          { "canonicalName": "UiBadge", "minCount": 3 },
+          { "canonicalName": "UiButton", "minCount": 4 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "searchPlaceholder": "搜索订单号或客户名称",
+          "selectedStatus": "all",
+          "rows": [
+            { "id": "ORD-1042", "customer": "星图工坊", "amount": "¥4,800.00", "status": "已完成", "variant": "success", "updatedAt": "2026-12-07 14:20" },
+            { "id": "ORD-1043", "customer": "CloudPulse", "amount": "¥1,290.00", "status": "处理中", "variant": "warning", "updatedAt": "2026-12-07 15:05" },
+            { "id": "ORD-1044", "customer": "KitePay Lab", "amount": "¥920.00", "status": "已取消", "variant": "destructive", "updatedAt": "2026-12-07 16:40" }
+          ]
+        },
+        "overflow": {
+          "searchPlaceholder": "输入超长订单号 ORD-2026-CNUS-998172635412 或客户全称进行模糊检索",
+          "selectedStatus": "all",
+          "rows": [
+            { "id": "ORD-2026-CNUS-998172635412", "customer": "星图工坊数字科技有限公司（上海研发中心）", "amount": "¥148,290.00", "status": "清关复核已完成", "variant": "success", "updatedAt": "2026-12-07 14:20:55" },
+            { "id": "ORD-2026-EUUK-441092837465", "customer": "CloudPulse Global Infrastructure Partners Ltd.", "amount": "¥61,290.00", "status": "等待风控二次确认", "variant": "warning", "updatedAt": "2026-12-07 15:05:18" },
+            { "id": "ORD-2026-APAC-775210948371", "customer": "KitePay Treasury & Cross-Border Settlement", "amount": "¥9,920.00", "status": "已作废退款完成", "variant": "destructive", "updatedAt": "2026-12-07 16:40:02" }
+          ]
+        },
+        "empty": {
+          "searchPlaceholder": "搜索订单号或客户名称",
+          "selectedStatus": "all",
+          "rows": []
+        }
+      }
+    },
+    {
+      "id": "c05",
+      "slug": "account-billing-form",
+      "name": "多段校验设置表单",
+      "category": "dense-admin",
+      "seed3": false,
+      "origin": "original",
+      "isOriginal": true,
+      "viewports": [{ "name": "desktop", "width": 1440, "height": 900 }],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 1 },
+          { "canonicalName": "UiInput", "minCount": 3, "expectedVariants": { "invalid": ["true", "false"] } },
+          { "canonicalName": "UiTextarea", "minCount": 1 },
+          { "canonicalName": "UiSwitch", "minCount": 1 },
+          { "canonicalName": "UiButton", "minCount": 2 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "orgName": "云澜控制台团队",
+          "orgId": "ORG-88412",
+          "billingEmail": "invalid-email-format",
+          "emailError": "请输入有效的企业结算邮箱地址（例如 finance@company.com）",
+          "invoiceNote": "需要开具增值税专用发票，抬头与税号已核验。",
+          "autoRenew": true
+        },
+        "overflow": {
+          "orgName": "云澜控制台亚太区多租户企业基础设施治理委员会及前端平台中心",
+          "orgId": "ORG-2026-CNUS-998172635412-LOCKED",
+          "billingEmail": "very.long.enterprise.billing.contact.department@cloudpulse-global-example.com",
+          "emailError": "邮箱校验失败：企业结算邮箱域名尚未加入白名单列表，请联系管理员在财务合规后台完成域名实名核验后再提交保存。",
+          "invoiceNote": "请按季度合并开具电子专用发票并抄送至华东区财务共享中心，备注订单串号 ORD-2026-CNUS-998172635412 以及项目预算代码 PRJ-FE-2026。",
+          "autoRenew": true
+        },
+        "empty": {
+          "orgName": "",
+          "orgId": "ORG-00000",
+          "billingEmail": "",
+          "emailError": "",
+          "invoiceNote": "",
+          "autoRenew": false
+        }
+      }
+    },
+    {
+      "id": "c06",
+      "slug": "analytics-kpi-shell",
+      "name": "指标概览顶栏 + 侧边导航壳",
+      "category": "dense-admin",
+      "seed3": false,
+      "origin": "remix-cc-by",
+      "isOriginal": false,
+      "viewports": [
+        { "name": "desktop", "width": 1440, "height": 900 },
+        { "name": "tablet", "width": 768, "height": 1024 },
+        { "name": "mobile", "width": 390, "height": 844 }
+      ],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 4 },
+          { "canonicalName": "UiBadge", "minCount": 4 },
+          { "canonicalName": "UiTabs", "minCount": 1 },
+          { "canonicalName": "UiButton", "minCount": 2 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "title": "CloudPulse 运行监控概览",
+          "activeRange": "7d",
+          "kpis": [
+            { "label": "日活跃请求", "value": "1,284,920", "delta": "+12.4%", "variant": "success" },
+            { "label": "一次可合并率", "value": "86.5%", "delta": "+4.2%", "variant": "primary" },
+            { "label": "平均 P95 延迟", "value": "142 ms", "delta": "-8.1%", "variant": "success" },
+            { "label": "对比度告警", "value": "3", "delta": "需处理", "variant": "warning" }
+          ]
+        },
+        "overflow": {
+          "title": "CloudPulse 跨区域多集群前端构建与视觉质量实时监控中心 Telemetry Dashboard",
+          "activeRange": "30d",
+          "kpis": [
+            { "label": "全球双栈累计构建与渲染请求总量", "value": "128,492,045", "delta": "+124.8% YoY", "variant": "success" },
+            { "label": "多模型闭环自修后一次可合并通过率", "value": "94.75%", "delta": "+14.20%", "variant": "primary" },
+            { "label": "Chromium 容器渲染 P95 端到端耗时", "value": "1,428 ms", "delta": "-18.10%", "variant": "success" },
+            { "label": "暗黑模式 WCAG 2.1 AA 对比度异常", "value": "14 处", "delta": "高优待排查", "variant": "warning" }
+          ]
+        },
+        "empty": {
+          "title": "CloudPulse 运行监控概览",
+          "activeRange": "7d",
+          "kpis": []
+        }
+      }
+    },
+    {
+      "id": "c07",
+      "slug": "bilingual-ticket-feed",
+      "name": "跨国物流工单卡片流",
+      "category": "cjk-dirty-data",
+      "seed3": true,
+      "origin": "original",
+      "isOriginal": true,
+      "viewports": [
+        { "name": "desktop", "width": 1440, "height": 900 },
+        { "name": "mobile", "width": 390, "height": 844 }
+      ],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 2 },
+          { "canonicalName": "UiBadge", "minCount": 4 },
+          { "canonicalName": "UiButton", "minCount": 2 },
+          { "canonicalName": "UiAvatar", "minCount": 2 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "tickets": [
+            {
+              "code": "ORD-2026-CNUS-998172635412",
+              "title": "上海浦东枢纽清关单据英文品名与 HS 编码同步核验",
+              "summary": "Customer reported customs invoice SKU description mismatch between CN manifest and US destination portal.",
+              "assignee": "张若琳",
+              "initials": "张",
+              "tags": [
+                { "label": "优先处理", "variant": "warning" },
+                { "label": "CN → US", "variant": "primary" },
+                { "label": "清关复核", "variant": "neutral" }
+              ]
+            },
+            {
+              "code": "ORD-2026-EUSG-441098223109",
+              "title": "Singapore Hub 温控传感器离线告警排查",
+              "summary": "冷链车厢 03 号网关在 08:40 UTC 出现短暂心跳丢失，需确认固件重连日志。",
+              "assignee": "Liam Wu",
+              "initials": "LW",
+              "tags": [
+                { "label": "冷链监控", "variant": "destructive" },
+                { "label": "SG Hub", "variant": "neutral" }
+              ]
+            }
+          ]
+        },
+        "overflow": {
+          "tickets": [
+            {
+              "code": "ORD-2026-CNUS-998172635412-EXTENDED-MANIFEST-9910",
+              "title": "上海浦东国际货运枢纽跨境清关电子联单英文商品归类与多国税则号同步核验处理超长工单标题 Bilingual Verification",
+              "summary": "Customer reported customs invoice SKU description mismatch across CN-SHA, HKG, LAX and JFK distribution portals requiring immediate reconciliation before carrier cutoff window closes at 23:59 UTC.",
+              "assignee": "张若琳（跨境关务与合规协调组）",
+              "initials": "张",
+              "tags": [
+                { "label": "特急高优SLA", "variant": "warning" },
+                { "label": "CN-PVG → US-LAX", "variant": "primary" },
+                { "label": "电子关务单证", "variant": "neutral" },
+                { "label": "双语自动核验", "variant": "success" }
+              ]
+            },
+            {
+              "code": "ORD-2026-EUSG-441098223109-TELEMETRY-GATEWAY",
+              "title": "Singapore Changi Hub 冷链物联网网关重连异常与多语种告警推送滞后排查",
+              "summary": "冷链车厢 03 号网关在多节点切换期间出现长达 180 秒的心跳超时，需要研发与现场运维联合追踪日志标识符 TRACE-998172635412881。",
+              "assignee": "Liam Alexander Wu",
+              "initials": "LW",
+              "tags": [
+                { "label": "冷链告警", "variant": "destructive" },
+                { "label": "SG-SIN Hub", "variant": "neutral" },
+                { "label": "IoT Telemetry", "variant": "primary" }
+              ]
+            }
+          ]
+        },
+        "empty": {
+          "tickets": []
+        }
+      }
+    },
+    {
+      "id": "c08",
+      "slug": "ecommerce-sku-panel",
+      "name": "商品 SKU 规格选择信息卡",
+      "category": "cjk-dirty-data",
+      "seed3": false,
+      "origin": "original",
+      "isOriginal": true,
+      "viewports": [{ "name": "desktop", "width": 1440, "height": 900 }],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 1 },
+          { "canonicalName": "UiBadge", "minCount": 2 },
+          { "canonicalName": "UiButton", "minCount": 4 },
+          { "canonicalName": "UiDivider", "minCount": 1 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "productName": "星图 Pro 机械校准键盘套件",
+          "price": "¥1,299.00",
+          "unit": "/ 套",
+          "stockLabel": "现货直发",
+          "selectedSpec": "87 键 · 哑光深空灰",
+          "specs": [
+            { "label": "87 键 · 哑光深空灰", "disabled": false, "selected": true },
+            { "label": "87 键 · 阳极银", "disabled": false, "selected": false },
+            { "label": "104 键 · 限量联名款", "disabled": true, "selected": false }
+          ]
+        },
+        "overflow": {
+          "productName": "星图 Pro 旗舰双模热插拔机械校准键盘套件（含 PBT 双色注塑中英文双刻键帽与航空插头线材）",
+          "price": "¥12,999.00",
+          "unit": "/ 企业批量定制套装（含三年质保）",
+          "stockLabel": "华东保税仓现货直发 · 48小时内发出",
+          "selectedSpec": "87 键 · 哑光深空灰（静音红轴 Pro 定制版）",
+          "specs": [
+            { "label": "87 键 · 哑光深空灰（静音红轴 Pro 定制版）", "disabled": false, "selected": true },
+            { "label": "87 键 · 阳极氧化铝银色（线性快银轴）", "disabled": false, "selected": false },
+            { "label": "104 键 · 开发者大会限量编号版（暂缺货）", "disabled": true, "selected": false }
+          ]
+        },
+        "empty": {
+          "productName": "商品信息已下架",
+          "price": "¥0.00",
+          "unit": "",
+          "stockLabel": "暂无库存",
+          "selectedSpec": "",
+          "specs": []
+        }
+      }
+    },
+    {
+      "id": "c09",
+      "slug": "notification-drawer-list",
+      "name": "通知中心时间线",
+      "category": "cjk-dirty-data",
+      "seed3": false,
+      "origin": "remix-cc-by",
+      "isOriginal": false,
+      "viewports": [{ "name": "desktop", "width": 1440, "height": 900 }],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 1 },
+          { "canonicalName": "UiTabs", "minCount": 1 },
+          { "canonicalName": "UiButton", "minCount": 1 },
+          { "canonicalName": "UiDivider", "minCount": 1 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "activeTab": "unread",
+          "notifications": [
+            { "title": "PR #418 通过全部视觉门禁", "body": "React 与 Vue 3 双栈得分均达到 96.4 分，已满足自动合入条件。", "time": "2 分钟前", "unread": true },
+            { "title": "Design System Token 已更新至 v0.1.0", "body": "新增 warning-fg 语义前景色，请运行 pnpm gen:tokens 同步。", "time": "1 小时前", "unread": true },
+            { "title": "周度对比度巡检完成", "body": "15 个用例在 Dark Mode 下全部通过 WCAG 2.1 AA 检查。", "time": "昨天", "unread": false }
+          ]
+        },
+        "overflow": {
+          "activeTab": "all",
+          "notifications": [
+            { "title": "Pull Request #418-EXTENDED 通过全量双栈视觉回归、AST 合规以及多视口压测门禁", "body": "React 与 Vue 3 双栈在本轮 15 个冻结用例中平均得分 96.42，最大跨栈偏差 0.35 分，追踪流水号 RUN-2026-CNUS-998172635412。", "time": "12 分钟前", "unread": true },
+            { "title": "Design System Token 单一真源规范版本已升级至 v0.1.0-rc2", "body": "请所有前置研发分支在合并前务必运行 pnpm check:tokens 校验哈希一致性，避免因本地手改 CSS 变量触发 Gate INTEGRITY_VIOLATION 阻断。", "time": "23 小时前", "unread": true },
+            { "title": "夜间定时 Dark Mode 全链路对比度巡检任务运行完毕", "body": "全部 15 个测试用例均已验证暗黑模式根节点相对亮度显著下降且所有文本对比度达标。", "time": "2026-12-01", "unread": false }
+          ]
+        },
+        "empty": {
+          "activeTab": "unread",
+          "notifications": []
+        }
+      }
+    },
+    {
+      "id": "c10",
+      "slug": "developer-api-keys",
+      "name": "API 密钥管理面板",
+      "category": "responsive-dark",
+      "seed3": false,
+      "origin": "original",
+      "isOriginal": true,
+      "viewports": [
+        { "name": "desktop", "width": 1440, "height": 900 },
+        { "name": "mobile", "width": 390, "height": 844 }
+      ],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 1 },
+          { "canonicalName": "UiAlert", "minCount": 1, "expectedVariants": { "variant": ["warning"] } },
+          { "canonicalName": "UiBadge", "minCount": 2 },
+          { "canonicalName": "UiButton", "minCount": 3, "expectedVariants": { "variant": ["primary", "destructive"] } }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "alertTitle": "请妥善保管生产密钥",
+          "alertBody": "密钥仅在创建时完整展示一次，请勿硬编码进前端源码或公开仓库。",
+          "keys": [
+            { "name": "Production Runner Key", "masked": "cp_live_9f2a••••••8c41", "scope": "只读评测", "lastUsed": "今天 19:20" },
+            { "name": "Staging CI Token", "masked": "cp_test_3b10••••••19e7", "scope": "仅限沙盒", "lastUsed": "3 天前" }
+          ]
+        },
+        "overflow": {
+          "alertTitle": "安全合规提醒：检测到多区域高频调用生产环境密钥权限范围较宽",
+          "alertBody": "建议按最小权限原则为不同 CI/CD Runner 分别签发独立密钥，并启用 90 天自动轮换策略。如怀疑泄露请立即吊销标识符 KEY-2026-CNUS-998172635412。",
+          "keys": [
+            { "name": "Global Production Automated Benchmark Runner Primary Access Key", "masked": "cp_live_9f2a77810044312298aabbccddeeff8c41", "scope": "全量只读 + 快照拉取", "lastUsed": "2026-12-07 19:20:44 UTC" },
+            { "name": "Staging Continuous Integration Preview Verification Service Token", "masked": "cp_test_3b1011223344556677889900aabbcc19e7", "scope": "沙盒构建触发", "lastUsed": "2026-12-04 08:11:09 UTC" }
+          ]
+        },
+        "empty": {
+          "alertTitle": "尚未创建 API 密钥",
+          "alertBody": "点击右上角创建新密钥即可接入本地评测脚本。",
+          "keys": []
+        }
+      }
+    },
+    {
+      "id": "c11",
+      "slug": "product-hero-bento",
+      "name": "营销 Hero + 三列 Bento 区",
+      "category": "responsive-dark",
+      "seed3": false,
+      "origin": "remix-cc-by",
+      "isOriginal": false,
+      "viewports": [
+        { "name": "desktop", "width": 1440, "height": 900 },
+        { "name": "tablet", "width": 768, "height": 1024 },
+        { "name": "mobile", "width": 390, "height": 844 }
+      ],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiBadge", "minCount": 1 },
+          { "canonicalName": "UiButton", "minCount": 2, "expectedVariants": { "variant": ["primary", "secondary"] } },
+          { "canonicalName": "UiCard", "minCount": 3 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "eyebrow": "v0.1 开源基准现已发布",
+          "headline": "让 AI 还原的设计稿真正能合入生产仓库",
+          "lead": "用确定性 AST 规范审计与真实浏览器双层 Diff，终结硬编码色值与绝对定位作弊。",
+          "cards": [
+            { "title": "双栈对等评测", "desc": "同一套 Figma 快照同时横向评测 React 19 与 Vue 3 代码生成质量。" },
+            { "title": "扁平视觉原子匹配", "desc": "跳过多余 div 嵌套噪声，精确对比几何间距与 OKLCH 色彩还原度。" },
+            { "title": "全链路反作弊压测", "desc": "多视口断点、1.8× 长文案与 Dark Mode 对比度校验让像素抄写无所遁形。" }
+          ]
+        },
+        "overflow": {
+          "eyebrow": "v0.1 开源工程基准与双栈确定性视觉门禁系统现已全面开放源码",
+          "headline": "让 AI Coding Agent 交付的设计稿真正符合企业规范并直接合入生产级前端仓库",
+          "lead": "结合 TypeScript / Vue SFC 静态 AST 分析、Playwright 扁平视觉原子匹配、白底校准 SSIM 以及全维度响应式与暗黑模式压测，彻底消除表面像素相似却无法维护的工程债务。",
+          "cards": [
+            { "title": "React 19 与 Vue 3 双栈对等横向基准测评", "desc": "基于同一套离线冻结 Figma 快照与单一真源 Design System，定量对比不同大模型在两门主流框架下的规范遵从差异。" },
+            { "title": "跨层级结构免疫的视觉原子二分匹配引擎", "desc": "将复杂 DOM 拆解为文本、表面与图标媒体三类原子，配合级联偏移补偿算法精准定位局部间距漂移。" },
+            { "title": "抗像素作弊的多视口与极限文案压力测试套件", "desc": "自动注入 1.8× 中英混排长串 REF-2026-CNUS-998172635412 与空态数据，实时拦截截断、碰撞与暗黑失效。" }
+          ]
+        },
+        "empty": {
+          "eyebrow": "v0.1 开源基准",
+          "headline": "Figma-to-PR Benchmark",
+          "lead": "",
+          "cards": []
+        }
+      }
+    },
+    {
+      "id": "c12",
+      "slug": "approval-detail-split",
+      "name": "分步向导头 + 审批详情双栏",
+      "category": "responsive-dark",
+      "seed3": false,
+      "origin": "original",
+      "isOriginal": true,
+      "viewports": [
+        { "name": "desktop", "width": 1440, "height": 900 },
+        { "name": "mobile", "width": 390, "height": 844 }
+      ],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 2 },
+          { "canonicalName": "UiBadge", "minCount": 2 },
+          { "canonicalName": "UiCheckbox", "minCount": 1 },
+          { "canonicalName": "UiRadio", "minCount": 2 },
+          { "canonicalName": "UiButton", "minCount": 2 },
+          { "canonicalName": "UiDivider", "minCount": 1 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "steps": ["提交申请", "法务合规", "财务终审"],
+          "activeStep": 1,
+          "requestTitle": "采购云渲染计算集群年度配额",
+          "applicant": "赵子墨 · 基础架构组",
+          "amount": "¥48,000.00",
+          "confirmed": true,
+          "decision": "approve"
+        },
+        "overflow": {
+          "steps": ["业务需求立项与预算初审", "法务合规与信息安全交叉评估", "集团财务共享中心终审放行"],
+          "activeStep": 1,
+          "requestTitle": "采购亚太区多节点隔离 Chromium 自动化视觉回归渲染集群年度专有云配额 REQ-2026-998172635412",
+          "applicant": "赵子墨 · 跨端基础架构与质量工程治理中心",
+          "amount": "¥1,248,000.00",
+          "confirmed": true,
+          "decision": "approve"
+        },
+        "empty": {
+          "steps": [],
+          "activeStep": 0,
+          "requestTitle": "暂无待审批单据",
+          "applicant": "—",
+          "amount": "¥0.00",
+          "confirmed": false,
+          "decision": "hold"
+        }
+      }
+    },
+    {
+      "id": "c13",
+      "slug": "noisy-unstructured-card",
+      "name": "无 Auto Layout 散装审批卡",
+      "category": "noisy-figma",
+      "seed3": false,
+      "origin": "noisy",
+      "isOriginal": false,
+      "viewports": [{ "name": "desktop", "width": 1440, "height": 900 }],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "dirtyNoise": "No Auto Layout (flat GROUPs) + detached RECTANGLE + TEXT buttons",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 1 },
+          { "canonicalName": "UiBadge", "minCount": 1 },
+          { "canonicalName": "UiButton", "minCount": 2, "expectedVariants": { "variant": ["primary", "secondary"] } }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "title": "权限变更审批 #APR-209",
+          "badge": "待复核",
+          "desc": "申请人请求开通测试环境发布流水线只读日志访问权限，有效期 30 天。",
+          "approveLabel": "同意放行",
+          "rejectLabel": "退回修改"
+        },
+        "overflow": {
+          "title": "生产与预发多环境跨区域权限变更审批单号 APR-2026-CNUS-998172635412",
+          "badge": "等待安全团队二次复核",
+          "desc": "申请人请求开通华东及北美测试集群自动化部署流水线只读日志、产物下载与视觉基线比对访问权限，合规留痕周期 180 天。",
+          "approveLabel": "确认批准并生效权限",
+          "rejectLabel": "驳回并附补充说明"
+        },
+        "empty": {
+          "title": "暂无审批任务",
+          "badge": "空闲",
+          "desc": "",
+          "approveLabel": "确认",
+          "rejectLabel": "取消"
+        }
+      }
+    },
+    {
+      "id": "c14",
+      "slug": "noisy-deep-nesting-panel",
+      "name": "深层嵌套 + 隐藏废弃图层面板",
+      "category": "noisy-figma",
+      "seed3": false,
+      "origin": "noisy",
+      "isOriginal": false,
+      "viewports": [{ "name": "desktop", "width": 1440, "height": 900 }],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "dirtyNoise": "6 nested Frame 42731xxx wrappers + 3 visible:false nodes + ungrouped vector paths",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 1 },
+          { "canonicalName": "UiTooltip", "minCount": 1 },
+          { "canonicalName": "UiButton", "minCount": 1 }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "panelTitle": "发布前安全检查清单",
+          "tooltipText": "所有静态扫描与视觉门禁均在离线容器内执行",
+          "items": [
+            "已拦截全部外部 CDN 图片与远程字体请求",
+            "Design System SHA-256 基线校验已锁定",
+            "Dark Mode 全文本对比度已验证通过"
+          ],
+          "actionLabel": "生成验收报告"
+        },
+        "overflow": {
+          "panelTitle": "生产级应用发布前全链路安全合规与视觉门禁核验清单 Checklist 2026",
+          "tooltipText": "所有静态 AST 规则扫描、颜色空间转换与跨断点压测均在无外网容器内执行完成",
+          "items": [
+            "已完整拦截全部非 localhost 外部图片、远程字库与未授权脚本请求 REF-2026-998172635412",
+            "Design System 单一真源文件与全部 15 个核心基础组件 SHA-256 哈希锁死通过",
+            "Dark Mode 暗黑切换下根背景亮度与全部正文大字 WCAG 2.1 AA 对比度校验达标"
+          ],
+          "actionLabel": "导出完整审计与验收报告"
+        },
+        "empty": {
+          "panelTitle": "发布前检查清单",
+          "tooltipText": "无检查项",
+          "items": [],
+          "actionLabel": "刷新清单"
+        }
+      }
+    },
+    {
+      "id": "c15",
+      "slug": "noisy-offscale-tokens",
+      "name": "近似脏色值 / 脏间距落地页卡",
+      "category": "noisy-figma",
+      "seed3": false,
+      "origin": "noisy",
+      "isOriginal": false,
+      "viewports": [{ "name": "desktop", "width": 1440, "height": 900 }],
+      "darkMode": true,
+      "allowedAbsoluteCount": 0,
+      "tokenPolicy": "strict-semantic",
+      "dirtyNoise": "Off-scale #2462EA (ΔE < 1.5 from primary) + 15px padding + 7px radius noise in Figma",
+      "expectedSpec": {
+        "components": [
+          { "canonicalName": "UiCard", "minCount": 1 },
+          { "canonicalName": "UiBadge", "minCount": 1 },
+          { "canonicalName": "UiButton", "minCount": 2, "expectedVariants": { "variant": ["primary", "ghost"] } }
+        ]
+      },
+      "fixtures": {
+        "default": {
+          "badge": "Token 吸附测试",
+          "title": "把近似脏数值收敛回项目规范",
+          "body": "即使设计稿里混入了 15px 边距或 ΔE < 1.5 的近似色值，工程实现也必须自动对齐到 p-4 与 bg-primary。",
+          "primaryCta": "采用规范 Token",
+          "ghostCta": "查看规则"
+        },
+        "overflow": {
+          "badge": "Design Token 自动吸附与归一化压力测试",
+          "title": "将设计稿中的非标近似脏色值与偏离刻度间距全部收敛回单一真源项目规范",
+          "body": "当真实设计师稿件因手动微调而混入 15px 内边距、7px 圆角或与 primary 色差 ΔE 小于 1.5 的近似十六进制色值时，前端交付代码应主动吸附到语义 Token（参考规则编号 RULE-2026-CNUS-998172635412）。",
+          "primaryCta": "一键应用项目语义 Token",
+          "ghostCta": "查看完整规范对照表"
+        },
+        "empty": {
+          "badge": "Token 测试",
+          "title": "暂无规则描述",
+          "body": "",
+          "primaryCta": "确认",
+          "ghostCta": "返回"
+        }
+      }
+    }
+  ]
+}

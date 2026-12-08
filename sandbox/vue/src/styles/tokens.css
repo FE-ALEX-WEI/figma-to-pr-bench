@@ -1,0 +1,84 @@
+/* AUTO-GENERATED from sandbox/shared/design-system.json — DO NOT EDIT */
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --ds-color-canvas: oklch(0.985 0.002 250);
+  --ds-color-surface: oklch(1 0 0);
+  --ds-color-surface-muted: oklch(0.955 0.005 250);
+  --ds-color-primary: oklch(0.49 0.21 262);
+  --ds-color-primary-hover: oklch(0.44 0.21 262);
+  --ds-color-secondary: oklch(0.94 0.008 255);
+  --ds-color-destructive: oklch(0.50 0.21 25);
+  --ds-color-success: oklch(0.45 0.15 150);
+  --ds-color-warning: oklch(0.48 0.14 68);
+  --ds-color-fg-primary: oklch(0.20 0.015 260);
+  --ds-color-fg-secondary: oklch(0.36 0.015 260);
+  --ds-color-fg-muted: oklch(0.47 0.014 260);
+  --ds-color-fg-inverse: oklch(0.99 0 0);
+  --ds-color-destructive-fg: oklch(0.99 0 0);
+  --ds-color-success-fg: oklch(0.99 0 0);
+  --ds-color-warning-fg: oklch(0.99 0 0);
+  --ds-color-border-default: oklch(0.88 0.008 255);
+  --ds-color-border-strong: oklch(0.75 0.012 255);
+  --ds-color-border-focus: oklch(0.49 0.21 262);
+  --ds-color-border-destructive: oklch(0.50 0.21 25);
+}
+
+.dark {
+  --ds-color-canvas: oklch(0.15 0.012 260);
+  --ds-color-surface: oklch(0.19 0.014 260);
+  --ds-color-surface-muted: oklch(0.24 0.016 260);
+  --ds-color-primary: oklch(0.51 0.20 262);
+  --ds-color-primary-hover: oklch(0.46 0.20 262);
+  --ds-color-secondary: oklch(0.28 0.016 260);
+  --ds-color-destructive: oklch(0.52 0.20 25);
+  --ds-color-success: oklch(0.48 0.15 150);
+  --ds-color-warning: oklch(0.50 0.14 68);
+  --ds-color-fg-primary: oklch(0.96 0.005 250);
+  --ds-color-fg-secondary: oklch(0.85 0.010 250);
+  --ds-color-fg-muted: oklch(0.74 0.012 250);
+  --ds-color-fg-inverse: oklch(0.99 0 0);
+  --ds-color-destructive-fg: oklch(0.99 0 0);
+  --ds-color-success-fg: oklch(0.99 0 0);
+  --ds-color-warning-fg: oklch(0.99 0 0);
+  --ds-color-border-default: oklch(0.32 0.016 260);
+  --ds-color-border-strong: oklch(0.44 0.018 260);
+  --ds-color-border-focus: oklch(0.65 0.18 262);
+  --ds-color-border-destructive: oklch(0.62 0.20 25);
+}
+
+@theme inline {
+  --color-canvas: var(--ds-color-canvas);
+  --color-surface: var(--ds-color-surface);
+  --color-surface-muted: var(--ds-color-surface-muted);
+  --color-primary: var(--ds-color-primary);
+  --color-primary-hover: var(--ds-color-primary-hover);
+  --color-secondary: var(--ds-color-secondary);
+  --color-destructive: var(--ds-color-destructive);
+  --color-success: var(--ds-color-success);
+  --color-warning: var(--ds-color-warning);
+  --color-fg-primary: var(--ds-color-fg-primary);
+  --color-fg-secondary: var(--ds-color-fg-secondary);
+  --color-fg-muted: var(--ds-color-fg-muted);
+  --color-fg-inverse: var(--ds-color-fg-inverse);
+  --color-destructive-fg: var(--ds-color-destructive-fg);
+  --color-success-fg: var(--ds-color-success-fg);
+  --color-warning-fg: var(--ds-color-warning-fg);
+  --color-border-default: var(--ds-color-border-default);
+  --color-border-strong: var(--ds-color-border-strong);
+  --color-border-focus: var(--ds-color-border-focus);
+  --color-border-destructive: var(--ds-color-border-destructive);
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+  --shadow-none: none;
+  --shadow-sm: 0 1px 2px 0 rgb(15 23 42 / 0.06);
+  --shadow-md: 0 4px 12px -2px rgb(15 23 42 / 0.10);
+  --shadow-lg: 0 10px 24px -4px rgb(15 23 42 / 0.14);
+  --font-sans: Inter, "Noto Sans SC", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}

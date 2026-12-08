@@ -1,0 +1,52 @@
+{
+  "default": {
+    "activeTab": "unread",
+    "notifications": [
+      {
+        "title": "PR #418 通过全部视觉门禁",
+        "body": "React 与 Vue 3 双栈得分均达到 96.4 分，已满足自动合入条件。",
+        "time": "2 分钟前",
+        "unread": true
+      },
+      {
+        "title": "Design System Token 已更新至 v0.1.0",
+        "body": "新增 warning-fg 语义前景色，请运行 pnpm gen:tokens 同步。",
+        "time": "1 小时前",
+        "unread": true
+      },
+      {
+        "title": "周度对比度巡检完成",
+        "body": "15 个用例在 Dark Mode 下全部通过 WCAG 2.1 AA 检查。",
+        "time": "昨天",
+        "unread": false
+      }
+    ]
+  },
+  "overflow": {
+    "activeTab": "all",
+    "notifications": [
+      {
+        "title": "Pull Request #418-EXTENDED 通过全量双栈视觉回归、AST 合规以及多视口压测门禁",
+        "body": "React 与 Vue 3 双栈在本轮 15 个冻结用例中平均得分 96.42，最大跨栈偏差 0.35 分，追踪流水号 RUN-2026-CNUS-998172635412。",
+        "time": "12 分钟前",
+        "unread": true
+      },
+      {
+        "title": "Design System Token 单一真源规范版本已升级至 v0.1.0-rc2",
+        "body": "请所有前置研发分支在合并前务必运行 pnpm check:tokens 校验哈希一致性，避免因本地手改 CSS 变量触发 Gate INTEGRITY_VIOLATION 阻断。",
+        "time": "23 小时前",
+        "unread": true
+      },
+      {
+        "title": "夜间定时 Dark Mode 全链路对比度巡检任务运行完毕",
+        "body": "全部 15 个测试用例均已验证暗黑模式根节点相对亮度显著下降且所有文本对比度达标。",
+        "time": "2026-12-01",
+        "unread": false
+      }
+    ]
+  },
+  "empty": {
+    "activeTab": "unread",
+    "notifications": []
+  }
+}

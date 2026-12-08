@@ -1,0 +1,746 @@
+{
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewport": "mobile",
+  "document": {
+    "id": "13:1",
+    "name": "filterable-orders-table",
+    "type": "FRAME",
+    "visible": true,
+    "clipsContent": true,
+    "absoluteBoundingBox": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 435
+    },
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "color": {
+          "r": 0.9765,
+          "g": 0.9804,
+          "b": 0.9843,
+          "a": 1
+        }
+      }
+    ],
+    "children": [
+      {
+        "id": "13:2",
+        "name": "SurfaceContainer",
+        "type": "FRAME",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 24,
+          "y": 24,
+          "width": 342,
+          "height": 387
+        },
+        "fills": [],
+        "cornerRadius": 8,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.8314,
+              "g": 0.8471,
+              "b": 0.8667,
+              "a": 1
+            }
+          }
+        ],
+        "strokeWeight": 1
+      },
+      {
+        "id": "13:3",
+        "name": "SurfaceContainer",
+        "type": "FRAME",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 49,
+          "y": 49,
+          "width": 292,
+          "height": 36
+        },
+        "fills": [],
+        "cornerRadius": 6,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.8314,
+              "g": 0.8471,
+              "b": 0.8667,
+              "a": 1
+            }
+          }
+        ],
+        "strokeWeight": 1
+      },
+      {
+        "id": "13:4",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "搜索订单号或客户名称",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 14,
+          "fontWeight": 400,
+          "lineHeightPx": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 49,
+          "y": 49,
+          "width": 292,
+          "height": 36
+        }
+      },
+      {
+        "id": "13:5",
+        "name": "SurfaceContainer",
+        "type": "FRAME",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 49,
+          "y": 93,
+          "width": 292,
+          "height": 36
+        },
+        "fills": [],
+        "cornerRadius": 6,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.8314,
+              "g": 0.8471,
+              "b": 0.8667,
+              "a": 1
+            }
+          }
+        ],
+        "strokeWeight": 1
+      },
+      {
+        "id": "13:6",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "全部状态",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 14,
+          "fontWeight": 400,
+          "lineHeightPx": 16.8
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 49,
+          "y": 93,
+          "width": 292,
+          "height": 36
+        }
+      },
+      {
+        "id": "13:7",
+        "name": "SurfaceContainer",
+        "type": "FRAME",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 49,
+          "y": 141,
+          "width": 292,
+          "height": 36
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0588,
+              "g": 0.3216,
+              "b": 0.8314,
+              "a": 1
+            }
+          }
+        ],
+        "cornerRadius": 6
+      },
+      {
+        "id": "13:8",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "导出报表",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 14,
+          "fontWeight": 500,
+          "lineHeightPx": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.9882,
+              "g": 0.9882,
+              "b": 0.9882,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 167,
+          "y": 149,
+          "width": 56,
+          "height": 20
+        }
+      },
+      {
+        "id": "13:9",
+        "name": "SurfaceContainer",
+        "type": "FRAME",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 49,
+          "y": 193,
+          "width": 292,
+          "height": 193
+        },
+        "fills": [],
+        "cornerRadius": 8,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.8314,
+              "g": 0.8471,
+              "b": 0.8667,
+              "a": 1
+            }
+          }
+        ],
+        "strokeWeight": 1
+      },
+      {
+        "id": "13:10",
+        "name": "SurfaceContainer",
+        "type": "FRAME",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 50,
+          "y": 194,
+          "width": 291,
+          "height": 32.5
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.9333,
+              "g": 0.9412,
+              "b": 0.9529,
+              "a": 1
+            }
+          }
+        ],
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.8314,
+              "g": 0.8471,
+              "b": 0.8667,
+              "a": 1
+            }
+          }
+        ],
+        "strokeWeight": 0.25
+      },
+      {
+        "id": "13:11",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "订单编号",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 12,
+          "fontWeight": 600,
+          "lineHeightPx": 16
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.2235,
+              "g": 0.2392,
+              "b": 0.2706,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 62,
+          "y": 201,
+          "width": 48,
+          "height": 17
+        }
+      },
+      {
+        "id": "13:12",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "客户名称",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 12,
+          "fontWeight": 600,
+          "lineHeightPx": 16
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.2235,
+              "g": 0.2392,
+              "b": 0.2706,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 143.61,
+          "y": 201,
+          "width": 48,
+          "height": 17
+        }
+      },
+      {
+        "id": "13:13",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "结算金额",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 12,
+          "fontWeight": 600,
+          "lineHeightPx": 16
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.2235,
+              "g": 0.2392,
+              "b": 0.2706,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 275.52,
+          "y": 201,
+          "width": 48,
+          "height": 17
+        }
+      },
+      {
+        "id": "13:14",
+        "name": "SurfaceContainer",
+        "type": "FRAME",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 50,
+          "y": 226.5,
+          "width": 291,
+          "height": 53
+        },
+        "fills": [],
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.8314,
+              "g": 0.8471,
+              "b": 0.8667,
+              "a": 1
+            }
+          }
+        ],
+        "strokeWeight": 0.25
+      },
+      {
+        "id": "13:15",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "ORD-1042",
+        "style": {
+          "fontFamily": "JetBrains Mono",
+          "fontSize": 12,
+          "fontWeight": 400,
+          "lineHeightPx": 16
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 62,
+          "y": 246,
+          "width": 57.61,
+          "height": 14
+        }
+      },
+      {
+        "id": "13:16",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "星图工坊",
+        "style": {
+          "fontFamily": "Noto Sans SC",
+          "fontSize": 14,
+          "fontWeight": 500,
+          "lineHeightPx": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 143.61,
+          "y": 243,
+          "width": 56,
+          "height": 20
+        }
+      },
+      {
+        "id": "13:17",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "¥4,800.00",
+        "style": {
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": 400,
+          "lineHeightPx": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 247.89,
+          "y": 245,
+          "width": 75.63,
+          "height": 16
+        }
+      },
+      {
+        "id": "13:18",
+        "name": "SurfaceContainer",
+        "type": "FRAME",
+        "visible": true,
+        "absoluteBoundingBox": {
+          "x": 50,
+          "y": 279.5,
+          "width": 291,
+          "height": 53
+        },
+        "fills": [],
+        "cornerRadius": 0,
+        "strokes": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.8314,
+              "g": 0.8471,
+              "b": 0.8667,
+              "a": 1
+            }
+          }
+        ],
+        "strokeWeight": 0.25
+      },
+      {
+        "id": "13:19",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "ORD-1043",
+        "style": {
+          "fontFamily": "JetBrains Mono",
+          "fontSize": 12,
+          "fontWeight": 400,
+          "lineHeightPx": 16
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 62,
+          "y": 299,
+          "width": 57.61,
+          "height": 14
+        }
+      },
+      {
+        "id": "13:20",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "CloudPulse",
+        "style": {
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": 500,
+          "lineHeightPx": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 143.61,
+          "y": 296,
+          "width": 74.44,
+          "height": 20
+        }
+      },
+      {
+        "id": "13:21",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "¥1,290.00",
+        "style": {
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": 400,
+          "lineHeightPx": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 247.89,
+          "y": 298,
+          "width": 75.63,
+          "height": 16
+        }
+      },
+      {
+        "id": "13:22",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "ORD-1044",
+        "style": {
+          "fontFamily": "JetBrains Mono",
+          "fontSize": 12,
+          "fontWeight": 400,
+          "lineHeightPx": 16
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 62,
+          "y": 352,
+          "width": 57.61,
+          "height": 14
+        }
+      },
+      {
+        "id": "13:23",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "KitePay Lab",
+        "style": {
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": 500,
+          "lineHeightPx": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 143.61,
+          "y": 349,
+          "width": 80.28,
+          "height": 20
+        }
+      },
+      {
+        "id": "13:24",
+        "name": "CopyText",
+        "type": "TEXT",
+        "visible": true,
+        "characters": "¥920.00",
+        "style": {
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": 400,
+          "lineHeightPx": 20
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "color": {
+              "r": 0.0706,
+              "g": 0.0863,
+              "b": 0.1137,
+              "a": 1
+            }
+          }
+        ],
+        "absoluteBoundingBox": {
+          "x": 264.7,
+          "y": 351,
+          "width": 58.81,
+          "height": 16
+        }
+      }
+    ]
+  }
+}

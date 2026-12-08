@@ -1,0 +1,28 @@
+{
+  "default": {
+    "panelTitle": "发布前安全检查清单",
+    "tooltipText": "所有静态扫描与视觉门禁均在离线容器内执行",
+    "items": [
+      "已拦截全部外部 CDN 图片与远程字体请求",
+      "Design System SHA-256 基线校验已锁定",
+      "Dark Mode 全文本对比度已验证通过"
+    ],
+    "actionLabel": "生成验收报告"
+  },
+  "overflow": {
+    "panelTitle": "生产级应用发布前全链路安全合规与视觉门禁核验清单 Checklist 2026",
+    "tooltipText": "所有静态 AST 规则扫描、颜色空间转换与跨断点压测均在无外网容器内执行完成",
+    "items": [
+      "已完整拦截全部非 localhost 外部图片、远程字库与未授权脚本请求 REF-2026-998172635412",
+      "Design System 单一真源文件与全部 15 个核心基础组件 SHA-256 哈希锁死通过",
+      "Dark Mode 暗黑切换下根背景亮度与全部正文大字 WCAG 2.1 AA 对比度校验达标"
+    ],
+    "actionLabel": "导出完整审计与验收报告"
+  },
+  "empty": {
+    "panelTitle": "发布前检查清单",
+    "tooltipText": "无检查项",
+    "items": [],
+    "actionLabel": "刷新清单"
+  }
+}

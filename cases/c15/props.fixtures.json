@@ -1,0 +1,23 @@
+{
+  "default": {
+    "badge": "Token 吸附测试",
+    "title": "把近似脏数值收敛回项目规范",
+    "body": "即使设计稿里混入了 15px 边距或 ΔE < 1.5 的近似色值，工程实现也必须自动对齐到 p-4 与 bg-primary。",
+    "primaryCta": "采用规范 Token",
+    "ghostCta": "查看规则"
+  },
+  "overflow": {
+    "badge": "Design Token 自动吸附与归一化压力测试",
+    "title": "将设计稿中的非标近似脏色值与偏离刻度间距全部收敛回单一真源项目规范",
+    "body": "当真实设计师稿件因手动微调而混入 15px 内边距、7px 圆角或与 primary 色差 ΔE 小于 1.5 的近似十六进制色值时，前端交付代码应主动吸附到语义 Token（参考规则编号 RULE-2026-CNUS-998172635412）。",
+    "primaryCta": "一键应用项目语义 Token",
+    "ghostCta": "查看完整规范对照表"
+  },
+  "empty": {
+    "badge": "Token 测试",
+    "title": "暂无规则描述",
+    "body": "",
+    "primaryCta": "确认",
+    "ghostCta": "返回"
+  }
+}

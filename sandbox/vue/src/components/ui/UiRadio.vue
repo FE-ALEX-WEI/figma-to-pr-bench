@@ -1,0 +1,40 @@
+<script setup lang="ts">
+withDefaults(
+  defineProps<{
+    checked?: boolean;
+    disabled?: boolean;
+    label?: string;
+  }>(),
+  {
+    checked: false,
+    disabled: false,
+  },
+);
+
+const emit = defineEmits<{ change: [] }>();
+</script>
+
+<template>
+  <div
+    data-ui-component="UiRadio"
+    :data-checked="String(checked)"
+    class="inline-flex items-center gap-2"
+  >
+    <button
+      type="button"
+      role="radio"
+      :aria-checked="checked"
+      :disabled="disabled"
+      :class="[
+        'inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full border transition-colors',
+        'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-border-focus',
+        'disabled:cursor-not-allowed disabled:opacity-50',
+        checked ? 'border-primary bg-surface' : 'border-border-strong bg-surface',
+      ]"
+      @click="emit('change')"
+    >
+      <span v-if="checked" class="h-2 w-2 rounded-full bg-primary" />
+    </button>
+    <span v-if="label" class="text-sm text-fg-primary">{{ label }}</span>
+  </div>
+</template>

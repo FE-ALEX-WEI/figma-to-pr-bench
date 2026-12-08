@@ -1,0 +1,33 @@
+{
+  "name": "@bench/grader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "bin": {
+    "bench-grader": "./src/cli.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@vue/compiler-dom": "^3.5.13",
+    "@vue/compiler-sfc": "^3.5.13",
+    "culori": "^4.0.2",
+    "pixelmatch": "^6.0.0",
+    "playwright-core": "^1.52.0",
+    "pngjs": "^7.0.0",
+    "postcss": "^8.5.3",
+    "typescript": "^5.8.2"
+  },
+  "devDependencies": {
+    "@types/culori": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/pixelmatch": "^5.2.6",
+    "@types/pngjs": "^6.0.5",
+    "tsx": "^4.19.3"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "default": {
+    "searchPlaceholder": "搜索订单号或客户名称",
+    "selectedStatus": "all",
+    "rows": [
+      {
+        "id": "ORD-1042",
+        "customer": "星图工坊",
+        "amount": "¥4,800.00",
+        "status": "已完成",
+        "variant": "success",
+        "updatedAt": "2026-12-07 14:20"
+      },
+      {
+        "id": "ORD-1043",
+        "customer": "CloudPulse",
+        "amount": "¥1,290.00",
+        "status": "处理中",
+        "variant": "warning",
+        "updatedAt": "2026-12-07 15:05"
+      },
+      {
+        "id": "ORD-1044",
+        "customer": "KitePay Lab",
+        "amount": "¥920.00",
+        "status": "已取消",
+        "variant": "destructive",
+        "updatedAt": "2026-12-07 16:40"
+      }
+    ]
+  },
+  "overflow": {
+    "searchPlaceholder": "输入超长订单号 ORD-2026-CNUS-998172635412 或客户全称进行模糊检索",
+    "selectedStatus": "all",
+    "rows": [
+      {
+        "id": "ORD-2026-CNUS-998172635412",
+        "customer": "星图工坊数字科技有限公司（上海研发中心）",
+        "amount": "¥148,290.00",
+        "status": "清关复核已完成",
+        "variant": "success",
+        "updatedAt": "2026-12-07 14:20:55"
+      },
+      {
+        "id": "ORD-2026-EUUK-441092837465",
+        "customer": "CloudPulse Global Infrastructure Partners Ltd.",
+        "amount": "¥61,290.00",
+        "status": "等待风控二次确认",
+        "variant": "warning",
+        "updatedAt": "2026-12-07 15:05:18"
+      },
+      {
+        "id": "ORD-2026-APAC-775210948371",
+        "customer": "KitePay Treasury & Cross-Border Settlement",
+        "amount": "¥9,920.00",
+        "status": "已作废退款完成",
+        "variant": "destructive",
+        "updatedAt": "2026-12-07 16:40:02"
+      }
+    ]
+  },
+  "empty": {
+    "searchPlaceholder": "搜索订单号或客户名称",
+    "selectedStatus": "all",
+    "rows": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "components": [
+    {
+      "canonicalName": "UiCard",
+      "minCount": 1
+    },
+    {
+      "canonicalName": "UiInput",
+      "minCount": 3,
+      "expectedVariants": {
+        "invalid": [
+          "true",
+          "false"
+        ]
+      }
+    },
+    {
+      "canonicalName": "UiTextarea",
+      "minCount": 1
+    },
+    {
+      "canonicalName": "UiSwitch",
+      "minCount": 1
+    },
+    {
+      "canonicalName": "UiButton",
+      "minCount": 2
+    }
+  ]
+}

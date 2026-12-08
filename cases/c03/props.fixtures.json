@@ -1,0 +1,64 @@
+{
+  "default": {
+    "workspaceName": "NovaGrid 研发工作区",
+    "members": [
+      {
+        "initials": "林",
+        "name": "林知夏",
+        "email": "zhixia.lin@novagrid.example",
+        "role": "admin",
+        "status": "已激活",
+        "owner": true
+      },
+      {
+        "initials": "EC",
+        "name": "Ethan Chen",
+        "email": "ethan.chen@novagrid.example",
+        "role": "editor",
+        "status": "已激活",
+        "owner": false
+      },
+      {
+        "initials": "周",
+        "name": "周明远",
+        "email": "mingyuan.zhou@novagrid.example",
+        "role": "viewer",
+        "status": "待接收",
+        "owner": false
+      }
+    ]
+  },
+  "overflow": {
+    "workspaceName": "NovaGrid 全球多区域设计系统与前端工程架构委员会工作区 Extended Governance Workspace",
+    "members": [
+      {
+        "initials": "林",
+        "name": "林知夏（首席前端架构与设计系统负责人）",
+        "email": "zhixia.lin.architecture.governance@novagrid-enterprise.example",
+        "role": "admin",
+        "status": "超级管理员",
+        "owner": true
+      },
+      {
+        "initials": "EC",
+        "name": "Ethan Alexander Chen-Williams",
+        "email": "ethan.alexander.chen.williams@novagrid-enterprise.example",
+        "role": "editor",
+        "status": "正常使用中",
+        "owner": false
+      },
+      {
+        "initials": "周",
+        "name": "周明远（跨端视觉回归质量保证专家）",
+        "email": "mingyuan.zhou.qa.automation@novagrid-enterprise.example",
+        "role": "viewer",
+        "status": "等待邮件确认",
+        "owner": false
+      }
+    ]
+  },
+  "empty": {
+    "workspaceName": "NovaGrid 研发工作区",
+    "members": []
+  }
+}

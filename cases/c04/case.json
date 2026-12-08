@@ -1,0 +1,25 @@
+{
+  "id": "c04",
+  "slug": "filterable-orders-table",
+  "name": "带筛选栏的数据表格",
+  "category": "dense-admin",
+  "seed3": true,
+  "origin": "remix-cc-by",
+  "isOriginal": false,
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "darkMode": true,
+  "allowedAbsoluteCount": 0,
+  "tokenPolicy": "strict-semantic"
+}

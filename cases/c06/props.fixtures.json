@@ -1,0 +1,67 @@
+{
+  "default": {
+    "title": "CloudPulse 运行监控概览",
+    "activeRange": "7d",
+    "kpis": [
+      {
+        "label": "日活跃请求",
+        "value": "1,284,920",
+        "delta": "+12.4%",
+        "variant": "success"
+      },
+      {
+        "label": "一次可合并率",
+        "value": "86.5%",
+        "delta": "+4.2%",
+        "variant": "primary"
+      },
+      {
+        "label": "平均 P95 延迟",
+        "value": "142 ms",
+        "delta": "-8.1%",
+        "variant": "success"
+      },
+      {
+        "label": "对比度告警",
+        "value": "3",
+        "delta": "需处理",
+        "variant": "warning"
+      }
+    ]
+  },
+  "overflow": {
+    "title": "CloudPulse 跨区域多集群前端构建与视觉质量实时监控中心 Telemetry Dashboard",
+    "activeRange": "30d",
+    "kpis": [
+      {
+        "label": "全球双栈累计构建与渲染请求总量",
+        "value": "128,492,045",
+        "delta": "+124.8% YoY",
+        "variant": "success"
+      },
+      {
+        "label": "多模型闭环自修后一次可合并通过率",
+        "value": "94.75%",
+        "delta": "+14.20%",
+        "variant": "primary"
+      },
+      {
+        "label": "Chromium 容器渲染 P95 端到端耗时",
+        "value": "1,428 ms",
+        "delta": "-18.10%",
+        "variant": "success"
+      },
+      {
+        "label": "暗黑模式 WCAG 2.1 AA 对比度异常",
+        "value": "14 处",
+        "delta": "高优待排查",
+        "variant": "warning"
+      }
+    ]
+  },
+  "empty": {
+    "title": "CloudPulse 运行监控概览",
+    "activeRange": "7d",
+    "kpis": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "c01",
+  "slug": "pricing-tiers-card",
+  "name": "SaaS 三栏定价卡片",
+  "category": "tokens-components",
+  "seed3": true,
+  "origin": "original",
+  "isOriginal": true,
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "darkMode": true,
+  "allowedAbsoluteCount": 0,
+  "tokenPolicy": "strict-semantic"
+}

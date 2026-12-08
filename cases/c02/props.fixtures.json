@@ -1,0 +1,51 @@
+{
+  "default": {
+    "orderNo": "KP-20261207-0482",
+    "status": "已付款待发货",
+    "channel": "KitePay 企业结算",
+    "items": [
+      {
+        "name": "星图工坊设计系统授权（年度席位）",
+        "qty": 3,
+        "amount": "¥2,400.00"
+      },
+      {
+        "name": "CI 视觉并发节点包（10 节点）",
+        "qty": 1,
+        "amount": "¥899.00"
+      }
+    ],
+    "subtotal": "¥3,299.00",
+    "discount": "-¥300.00",
+    "total": "¥2,999.00"
+  },
+  "overflow": {
+    "orderNo": "ORD-2026-CNUS-998172635412-SETTLEMENT",
+    "status": "跨境清关与合规复核已完成",
+    "channel": "KitePay Global Enterprise Multi-Currency Treasury Account",
+    "items": [
+      {
+        "name": "星图工坊全球企业级多端设计系统授权及自动化视觉门禁年度订阅包（含中英双语基线）",
+        "qty": 120,
+        "amount": "¥128,400.00"
+      },
+      {
+        "name": "高并发离线 Chromium 渲染节点扩展包与暗黑模式对比度实时巡检服务",
+        "qty": 24,
+        "amount": "¥19,899.00"
+      }
+    ],
+    "subtotal": "¥148,299.00",
+    "discount": "-¥12,300.00",
+    "total": "¥135,999.00"
+  },
+  "empty": {
+    "orderNo": "",
+    "status": "暂无订单",
+    "channel": "",
+    "items": [],
+    "subtotal": "¥0.00",
+    "discount": "¥0.00",
+    "total": "¥0.00"
+  }
+}

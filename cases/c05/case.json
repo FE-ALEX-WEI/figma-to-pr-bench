@@ -1,0 +1,20 @@
+{
+  "id": "c05",
+  "slug": "account-billing-form",
+  "name": "多段校验设置表单",
+  "category": "dense-admin",
+  "seed3": false,
+  "origin": "original",
+  "isOriginal": true,
+  "snapshotSource": "synthetic-v0.1-baseline",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900
+    }
+  ],
+  "darkMode": true,
+  "allowedAbsoluteCount": 0,
+  "tokenPolicy": "strict-semantic"
+}
