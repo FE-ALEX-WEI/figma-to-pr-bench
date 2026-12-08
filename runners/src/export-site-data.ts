@@ -405,7 +405,7 @@ export function exportSiteData(options: {
     schemaVersion: '0.1.0',
     generatedAt: new Date().toISOString(),
     snapshotNotice:
-      'All v0.1 leaderboard entries tagged synthetic-baseline are real measurements from @bench/grader + headless Chromium across all 15 frozen CaseBundles (snapshotSource: synthetic-v0.1-baseline). No external commercial LLM scores are fabricated.',
+      'v0.1 Calibration Baselines: 120 headless Chromium measurements across 15 offline CaseBundles (kind: synthetic-baseline, snapshotSource: synthetic-v0.1-baseline). Run `pnpm bench:run --mode llm` or submit a PR to add external model results.',
     cases: caseEntries,
     runs,
     parity,

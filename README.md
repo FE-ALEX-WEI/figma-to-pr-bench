@@ -1,5 +1,13 @@
 # figma-to-pr-bench
 
+[![CI](https://github.com/FE-ALEX-WEI/figma-to-pr-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/FE-ALEX-WEI/figma-to-pr-bench/actions/workflows/ci.yml)
+[![Deploy Leaderboard](https://github.com/FE-ALEX-WEI/figma-to-pr-bench/actions/workflows/pages.yml/badge.svg)](https://github.com/FE-ALEX-WEI/figma-to-pr-bench/actions/workflows/pages.yml)
+[![Docker Font Check](https://github.com/FE-ALEX-WEI/figma-to-pr-bench/actions/workflows/docker.yml/badge.svg)](https://github.com/FE-ALEX-WEI/figma-to-pr-bench/actions/workflows/docker.yml)
+[![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](./LICENSE-CODE)
+[![Cases License: CC BY 4.0](https://img.shields.io/badge/Cases-CC%20BY%204.0-lightgrey.svg)](./LICENSE-CASES)
+
+**[Live Leaderboard](https://fe-alex-wei.github.io/figma-to-pr-bench/)** · **[Grader Docs](./packages/grader/README.md)** · **[Contributing](./CONTRIBUTING.md)**
+
 > **Figma-to-PR Benchmark**：不止衡量“从零写一张像设计稿的单页 HTML”，而是评测 AI Coding Agent 能否在**既有前端仓库**中，按项目组件库、语义 Token 与稳定性要求，把 Figma 设计稿交付为**可直接合并的 PR（React 19 + Vue 3）**。
 
 ---
@@ -16,9 +24,9 @@
 
 ---
 
-## 2. v0.1 实测基准结果（120 组实时无头 Chromium 评测）
+## 2. v0.1 校准基线结果（120 组无头 Chromium 实测）
 
-> **数据声明（Data Provenance）**：下表 8 条（`4 组策略 × React 19 / Vue 3 × 15 用例 = 120 组实时评测`）均由本仓库 `@bench/grader` 在本机无头 Chromium 下实测导出至 [`site/public/data/leaderboard.json`](./site/public/data/leaderboard.json)，类型为 **`synthetic-baseline`**（用例基于 `snapshotSource: "synthetic-v0.1-baseline"` 冻结基准包）。**不包含任何虚构的外部商业大模型得分**；外部模型评测需由用户自行配置 API Key 后执行 `pnpm bench:run --mode llm`。
+> **数据口径**：下表 8 组校准基线（`4 策略 × React 19 / Vue 3 × 15 用例 = 120 组实测`）由 `@bench/grader` 在无头 Chromium 下实测导出至 [`site/public/data/leaderboard.json`](./site/public/data/leaderboard.json)（类型标记 `synthetic-baseline`，基于 v0.1 离线参考快照 `synthetic-v0.1-baseline`）。欢迎通过 `pnpm bench:run --mode llm` 复现并提交外部模型与工作流 PR，或直接访问 [在线交互榜单](https://fe-alex-wei.github.io/figma-to-pr-bench/)。
 
 | Run | Stack | Type | Total | D1 规范 | D2 结构 | D3 像素 | D4 压测 | Merge-Ready |
 |---|---|---|---|---|---|---|---|---|
@@ -35,11 +43,11 @@
 
 ---
 
-## 3. 已完成仓库架构（v0.1）
+## 3. 仓库架构
 
 ```text
 figma-to-pr-bench/
-├── .github/workflows/       # ci.yml（全量校验与测试）与 pages.yml（静态榜单部署）
+├── .github/workflows/       # ci.yml（全量校验与测试）、pages.yml（榜单部署）与 docker.yml（字体锁镜像构建验证）
 ├── cases/c01..c15/          # 15 个离线冻结 CaseBundle（figma*.json + references/*.png + expected-spec.json + props.fixtures.json）
 ├── docker/                  # Playwright + Chromium + Inter / Noto Sans SC / JetBrains Mono 字体锁镜像定义与 verify-fonts.sh
 ├── packages/
@@ -51,7 +59,7 @@ figma-to-pr-bench/
 │   └── vue/                 # Vue 3 + TypeScript + Tailwind v4 靶场（与 React 完全对称的 15 UI 原语 + c01..c15 Gold 提交）
 ├── site/                    # Vite + React 19 + Tailwind v4 静态 Leaderboard 站点（象限图、双栈 Parity、滑块/热力图对比模态框、Case 目录）
 ├── tools/
-│   ├── build-case-bundles.mjs / validate-cases.mjs  # 离线用例生成与一致性/无禁用词校验证工具
+│   ├── build-case-bundles.mjs / validate-cases.mjs  # 离线用例生成与一致性/无禁用词校验工具
 │   ├── figma-exporter/      # Figma Desktop 本地双页插件（导出 Case Bundle + 同步 Bench UI Kit Variables）
 │   └── probes/              # 动工前 3 项技术探针（Figma 结构 / Tailwind v4 oklch 与 WCAG / 字体基线）
 ├── docs/
@@ -100,11 +108,20 @@ pnpm bench:export-site
 
 ---
 
-## 5. 已知环境边界与人工待办项（Honest Boundaries）
+## 5. Roadmap & 贡献方向
 
-1. **Docker 字体锁定镜像尚未在本地构建**：当前宿主机 Docker Desktop 未启动，`docker/Dockerfile` 与 `docker/verify-fonts.sh` 需在启用 Docker daemon 的环境执行 `docker build` 验证跨平台 Linux 像素一致性。
-2. **v0.1 CaseBundle 暂使用 `synthetic-v0.1-baseline` 快照**：`cases/c01..c15/` 由对等 Gold 参考渲染与结构重建工具离线冻结生成。若要在真实设计师 Figma 文件上对外发布商业模型榜单，需在有 Figma 桌面端账户的环境通过 [`tools/figma-exporter`](./tools/figma-exporter) 导出替换。
-3. **付费大模型跑分留白**：为严格遵守零未授权 API 消费原则，本仓库仅预置零费用的本地确定性基线数据；商业模型的 3 轮自修与输入消融榜单需在配置 API Key 后触发。
+### v0.1（当前版本）
+- [x] React 19 / Vue 3 双栈对称靶场（15 个自研 UI 原语 + Tailwind v4 `@theme inline` 单一真源）
+- [x] 确定性评分引擎 `@bench/grader`（Gate + D1–D4，含 12 项单元与 M1–M6 对抗变异测试）
+- [x] 15 题离线冻结 `CaseBundle`（`c01..c15`，当前为 `synthetic-v0.1-baseline` 参考快照）与 120 组校准基线
+- [x] 本地零配额 Figma 导出与变量同步插件（[`tools/figma-exporter`](./tools/figma-exporter)）
+- [x] 交互式静态 Leaderboard 站点（[在线访问](https://fe-alex-wei.github.io/figma-to-pr-bench/)，GitHub Pages 自动部署）
+- [x] Linux 字体锁定镜像（`Inter` / `Noto Sans SC` / `JetBrains Mono`）及 GitHub Actions 构建校验（[`docker.yml`](./.github/workflows/docker.yml)）
+
+### v0.2（规划中，欢迎 PR）
+- [ ] **主流大模型与 MCP 工作流首榜**：补齐 GPT / Claude / Gemini 及开源代码模型在「纯截图 vs Figma JSON vs 压缩上下文」「有无 `AGENTS-DS.md`」「1～3 轮自动修复」下的控制变量实测成绩
+- [ ] **真实设计师 Figma 源文件扩展**：使用 `tools/figma-exporter` 逐步升级并扩充真实 Figma 社区与原创设计稿用例
+- [ ] **独立分发**：将 `@bench/grader` 发布至 npm、将字体锁定镜像推送至 GHCR，便于第三方仓库直接接入 PR 门禁
 
 ---
 
