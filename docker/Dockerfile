@@ -14,7 +14,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && fc-cache -fv \
     && rm -rf /var/lib/apt/lists/*
 
+COPY docker/60-bench-fonts.conf /etc/fonts/conf.d/60-bench-fonts.conf
 COPY docker/verify-fonts.sh /usr/local/bin/verify-fonts.sh
-RUN chmod +x /usr/local/bin/verify-fonts.sh && /usr/local/bin/verify-fonts.sh
+RUN fc-cache -fv && chmod +x /usr/local/bin/verify-fonts.sh && /usr/local/bin/verify-fonts.sh
 
 WORKDIR /workspace
